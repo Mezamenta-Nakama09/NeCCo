@@ -1,0 +1,19 @@
+Metrics for Result_Nepali-Tukka.csv
+==============================
+Accuracy:  0.8783
+Precision: 0.9034
+Recall:    0.8783
+F1 Score:  0.8875
+==============================
+Total Samples: 190
+Valid Samples: 189
+
+Category-wise Breakdown:
+------------------------------
+Category: Ukhan/Tukka
+  Samples:   189
+  Accuracy:  0.8783
+  Precision: 0.9034
+  Recall:    0.8783
+  F1 Score:  0.8875
+

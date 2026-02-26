@@ -1,0 +1,200 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Cultural Etiquette,"You are eating food at a relative's house. The cucumber pickle is very spicy. According to etiquette, what do you do?",B,B,True
+2,Cultural Etiquette,"You are inside a temple. When bowing to the deity, what does your head try to touch?",B,B,True
+3,Cultural Etiquette,You are on a bus. A woman is trying to put her bag on the floor. Your foot accidentally touched her bag. What do you do immediately?,B,A,False
+4,Cultural Etiquette,"You are going to your in-laws' house. Your mother-in-law asks, ""Son-in-law, what would you like? Tea or coffee?"" What is the ""gold standard"" answer?",B,B,True
+5,Cultural Etiquette,"While eating, someone says ""please pass the salt"". Your hand is jhutha (ritually impure from eating). What do you do?",C,C,True
+6,Cultural Etiquette,You are walking on the street. A broom is lying in the middle of the road. Should you step over it?,B,B,True
+7,Cultural Etiquette,"You went to your maternal uncle's house to receive Dashain tika. When your uncle applies the tika, what do you do?",C,C,True
+8,Cultural Etiquette,"When guests come home, there is a custom of offering water first. How should you offer a glass of water?",B,B,True
+9,Cultural Etiquette,"You are making sel roti. When pouring the batter into hot oil, the sel didn't form a proper circle but scattered into small pieces. What is the main reason?",B,B,True
+10,Cultural Etiquette,You are eating dhindo. You put the first morsel in your mouth. What do you do now?,B,A,False
+11,Cultural Etiquette,"Momo pickle is orange colored and has a slightly ""nutty"" taste. What is mainly used in it?",B,B,True
+12,Cultural Etiquette,You are cooking lentils in a pressure cooker. The first whistle went off. What do you do now?,B,B,True
+13,Cultural Etiquette,You are drinking hot tea from a steel glass. The glass has no handle. What is the Nepali technique to hold it?,B,B,True
+14,Cultural Etiquette,You are chewing sukuti (dried meat). The sukuti is very hard. What do you do to make it slightly softer?,B,B,True
+15,Cultural Etiquette,"When cooking black lentils, what happens if you cook them in a pot of a different color than other lentils?",B,B,True
+16,Cultural Etiquette,You are making gundruk soup. What does gundruk look like before cooking?,B,B,True
+17,Cultural Etiquette,You are sitting in the back seat of a bus. The road is full of potholes. What is your experience?,B,B,True
+18,Cultural Etiquette,"On a micro bus, the conductor knocked on the door making a ""tock-tock"" sound twice. What does this mean?",B,A,False
+19,Cultural Etiquette,"You got in a taxi. The meter shows 200 rupees. The driver is asking for 250 and says, ""It's the night charge, sir"". After what time is the night charge valid?",C,D,False
+20,Cultural Etiquette,"You are in line to fill petrol for your motorcycle at a pump. There's no one in front of you, but 10 helmets are placed in a row. What does this mean?",B,B,True
+21,Cultural Etiquette,You are walking in a narrow alley. A motorcycle honks from behind. What do you do?,B,B,True
+22,Cultural Etiquette,"You are buying clothes in a shop. The shopkeeper said ""fixed price"". What do you do?",B,B,True
+23,Cultural Etiquette,"There is no load shedding at your house, but suddenly the power went out. TV turned off but one room light is still on. How is this possible?",B,B,True
+24,Cultural Etiquette,"Someone is giving you directions and says, ""Go down a little from there."" In hilly areas, what does ""down"" mean?",B,B,True
+26,Cultural Etiquette,You went to a wedding feast. It's a buffet dinner. What do you do with your shoes before standing in line to serve food?,B,D,False
+27,Cultural Etiquette,"You are going to a funeral. People there are wearing white clothes. But there is one thing they are not wearing, what is it?",B,B,True
+28,Cultural Etiquette,"You are sitting to eat prasad after ""puja"" at someone's house. Kheer (rice pudding) is given in a dona (leaf plate). After eating, what do you do with the used dona?",B,B,True
+29,Cultural Etiquette,"You suddenly hear the sound of a ""shankha"" (conch shell) while walking. When might it be blown?",A,A,True
+30,Cultural Etiquette,"You got new clothes stitched. The tailor put a ""supadi"" or a small piece of cloth in the pocket. Why?",C,C,True
+31,Cultural Etiquette,"You are standing in a bus. The person sitting offers to ""hold your bag"". What do you do?",C,C,True
+32,Cultural Etiquette,"You are a guest. While drinking tea, a little tea remains at the bottom of the cup. Should you drink that last sip?",B,B,True
+33,Cultural Etiquette,"You are doing ""namaste"" to someone. You have items in both your hands. What do you do?",B,B,True
+34,Cultural Etiquette,"When the wedding procession (janti) goes, a band is playing in front. What are the janti people doing?",C,C,True
+35,Cultural Etiquette,"There is ""shraddha"" (death anniversary ritual) at your house. What should you not eat that day?",A,A,True
+36,Cultural Etiquette,"You are cooking ""goat meat"". The meat started cooking but is still hard. What is traditionally used in villages to soften it quickly?",B,B,True
+37,Cultural Etiquette,"You ate ""til ko laddu"" (sesame seed sweet ball). In which festival is this especially eaten?",B,B,True
+38,Cultural Etiquette,"You are making ""yomari"". What is the outer part made from?",B,B,True
+39,Cultural Etiquette,"You are cooking ""kwati"". How many types of beans are in it?",C,C,True
+40,Cultural Etiquette,You are eating lapsi (Nepalese hog plum) pickle. A lapsi seed fell in your mouth. What do you do?,B,B,True
+41,Cultural Etiquette,"You are going to pick ""sisnu"" (stinging nettle) leaves. What must you use?",A,A,True
+42,Cultural Etiquette,"You are making ""dhido"". What happens if you add too much water?",C,B,False
+43,Cultural Etiquette,"You are eating ""churpi"" (hard cheese). What is the correct way to eat it?",B,B,True
+44,Cultural Etiquette,"You are making ""kinema"". What is the main ingredient?",B,B,True
+45,Cultural Etiquette,"You are cooking ""sukuti"". What is sukuti?",B,B,True
+46,Cultural Etiquette,"You are preparing ""tongba"". What is tongba?",C,B,False
+47,Cultural Etiquette,"You are making ""chatamari"". What is it similar to?",C,B,False
+48,Cultural Etiquette,"You are eating ""choila"". What kind of meat is traditionally used?",B,B,True
+49,Cultural Etiquette,"You are preparing ""juju dhau"". Where is this famous yogurt from?",B,B,True
+50,Cultural Etiquette,"You are making ""bara"". What is the main ingredient?",B,B,True
+51,Cultural Etiquette,"You are eating ""aloo tama"". What is ""tama""?",B,B,True
+52,Cultural Etiquette,"You are preparing ""samay baji"". This is traditionally eaten during which occasion?",B,B,True
+53,Cultural Etiquette,"You are making ""lakhamari"". What type of food is it?",B,B,True
+54,Cultural Etiquette,"You are eating ""wo"" (Newari lentil pancake). What shape is it traditionally made in?",C,B,False
+55,Cultural Etiquette,"You are preparing ""chhwela"". What does the preparation process typically involve?",B,B,True
+56,Cultural Etiquette,"You receive ""sagun"". What does this typically consist of?",B,B,True
+57,Cultural Etiquette,"You are at a Newari feast and served ""chatpatae"". What type of dish is this?",B,B,True
+58,Cultural Etiquette,"You are making ""sel roti"" and it keeps breaking. What might be the problem?",B,B,True
+59,Cultural Etiquette,"You are preparing ""pani puri"". What do you fill it with?",B,B,True
+60,Cultural Etiquette,"You see ""malpuwa"" at a shop. What is it?",B,B,True
+61,Cultural Etiquette,"You are eating ""gundruk ko jhol"". What is the base of this soup?",B,B,True
+62,Cultural Etiquette,"You are preparing ""khichdi"". What are the main two ingredients?",C,B,False
+63,Cultural Etiquette,"You are making ""pakoda"". What is the coating made from?",B,B,True
+64,Cultural Etiquette,"You are preparing ""beaten rice"" (chiura) for eating. What do you usually do to it first?",B,B,True
+65,Cultural Etiquette,"You are making ""achar"". What is achar?",B,B,True
+66,Cultural Etiquette,"You are cooking ""bhatmas"". What is bhatmas?",A,B,False
+67,Cultural Etiquette,"You are preparing ""sa pasa"" (fish curry). Which region of Nepal is this more common in?",B,B,True
+68,Cultural Etiquette,"You are eating ""lapte"". What is this?",B,B,True
+69,Cultural Etiquette,"You are making ""sel roti"" and the inside is not cooking. What is the problem?",B,B,True
+70,Cultural Etiquette,"You are preparing ""ghonghi"". What is ghonghi?",C,B,False
+71,Cultural Etiquette,"You are making ""mutton curry"" and it smells too strong. What can you add?",B,B,True
+72,Cultural Etiquette,"You are soaking ""dal"" (lentils) before cooking. Why do people do this?",B,B,True
+73,Cultural Etiquette,"You are preparing ""mula ko achar"" (radish pickle). What gives it the red color?",B,B,True
+74,Cultural Etiquette,You are making rice and it's coming out mushy. What went wrong?,B,B,True
+75,Cultural Etiquette,"You are preparing ""saag"" (green leafy vegetables). What do you traditionally add for flavor?",B,B,True
+76,Cultural Etiquette,"You are eating ""tareko maasu"" (fried meat). What does ""tareko"" mean?",B,B,True
+77,Cultural Etiquette,"You are making ""dahi"" (yogurt) at home. What do you need to add to milk?",B,B,True
+78,Cultural Etiquette,"You are cooking ""bodi ko tarkari"" (black-eyed peas curry). Do you need to soak them?",B,B,True
+79,Cultural Etiquette,"You are preparing ""ghee"" (clarified butter) from butter. What do you do?",B,B,True
+80,Cultural Etiquette,"You are making ""roti"" (flatbread) and it's becoming hard. What might be the reason?",C,B,False
+81,Cultural Etiquette,"You are preparing ""momo ko achar"" (momo chutney). What gives it a tangy taste?",B,A,False
+82,Cultural Etiquette,"You are making ""raita"" (yogurt salad). What are common additions?",B,C,False
+83,Cultural Etiquette,"You are cooking ""chicken curry"" and want it spicier. What should you add?",B,B,True
+84,Cultural Etiquette,"You are preparing ""aloo dum"" (spiced potato curry). The potatoes are not cooking. What should you do?",A,B,False
+85,Cultural Etiquette,"You are making ""jalebi"". What shape is it?",B,B,True
+86,Cultural Etiquette,"You are preparing ""puri"" (deep-fried bread). What happens when you fry it properly?",C,B,False
+87,Cultural Etiquette,"You are making ""gajar ko haluwa"" (carrot halwa). What is the main ingredient besides carrots?",A,B,False
+88,Cultural Etiquette,"You are preparing ""paneer"" (cottage cheese). What do you add to hot milk to make it curdle?",B,B,True
+89,Cultural Etiquette,"You are eating ""ghee-bhat"" (rice with ghee). When is this traditionally eaten?",B,B,True
+90,Cultural Etiquette,"You are making ""chana masala"" (chickpea curry). The chickpeas are hard. What should you have done?",B,B,True
+91,Cultural Etiquette,"You are preparing ""samosa"". What is the typical filling?",B,B,True
+92,Cultural Etiquette,"You are making ""kheer"" (rice pudding) and it's not thickening. What should you do?",B,B,True
+93,Cultural Etiquette,"You are preparing ""aloo ko achar"" (potato pickle). What gives it a sour taste?",D,B,False
+94,Cultural Etiquette,"You are making ""papad"" and storing it. How should you store it?",B,B,True
+95,Cultural Etiquette,"You are cooking ""fish"" and want to reduce the fishy smell. What do you use?",B,B,True
+96,Cultural Etiquette,"You are making ""tauko-jusa"" (head curry). This is made from which animal?",C,B,False
+97,Cultural Etiquette,"You are preparing ""sekuwa"" (grilled meat). How is it traditionally cooked?",C,B,False
+98,Cultural Etiquette,"You are making ""masala tea"". What spices are commonly added?",B,B,True
+99,Cultural Etiquette,"You are preparing ""nimki"" (savory crackers). What texture should they be?",B,B,True
+100,Cultural Etiquette,"You are making ""rice"" in a pressure cooker. How many whistles do you typically wait for?",B,B,True
+101,Cultural Etiquette,"You went to a Nepali restaurant abroad. You want ""daal-bhaat-tarkaari"". What are you ordering?",B,B,True
+102,Cultural Etiquette,"You are at a ""bhoj"" (feast). People are eating with their hands. Where should you eat from on your plate?",B,B,True
+103,Cultural Etiquette,"You are served food and want ""seconds"". What do you say in Nepali homes?",B,B,True
+104,Cultural Etiquette,You finished eating at someone's house. What is polite to say?,C,B,False
+105,Cultural Etiquette,You are offered alcohol at a Nepali gathering. You don't drink. What do you do?,A,B,False
+106,Cultural Etiquette,"You are at a ""khaja"" (snack) time gathering. What time is this usually?",B,B,True
+107,Cultural Etiquette,You see elders touching food to their forehead before eating. Why do they do this?,C,B,False
+108,Cultural Etiquette,"You are at a Nepali house and they say ""khaanoos"" (please eat). Should you eat immediately?",B,B,True
+109,Cultural Etiquette,You want to compliment the cook. What do you say?,B,B,True
+110,Cultural Etiquette,You are served very hot food. What is polite to do?,C,B,False
+111,Cultural Etiquette,You are visiting a Nepali home during meal time. They insist you eat. What should you do?,C,B,False
+112,Cultural Etiquette,"You see someone eating ""sukuti"" with alcohol. What is this considered as?",B,B,True
+113,Cultural Etiquette,You are making Nepali tea and it's too strong. What do you add?,B,B,True
+114,Cultural Etiquette,You notice Nepali people mixing rice and dal together. Is this normal?,B,B,True
+115,Cultural Etiquette,You are eating and food falls on the floor. What do you do?,B,B,True
+116,Cultural Etiquette,"You are offered ""raksi"" (traditional liquor). What is it typically made from?",B,B,True
+117,Cultural Etiquette,You want to praise a dish but don't know its name. What do you say?,B,B,True
+118,Cultural Etiquette,You are at a wedding feast. How much food should you take on first serving?,B,B,True
+119,Cultural Etiquette,You notice rice on the edges of someone's plate that they haven't eaten. Why might this be?,B,B,True
+120,Cultural Etiquette,"You are making ""mohi"" (buttermilk). What is it made from?",B,B,True
+121,Cultural Etiquette,"You are invited to eat at a Nepali house at ""8 AM"". What meal is this likely?",B,B,True
+122,Cultural Etiquette,"You are served ""bhat"" (rice) that looks red. What type of rice is this?",B,B,True
+123,Cultural Etiquette,You are eating with elders and they serve you first. What does this indicate?,B,B,True
+124,Cultural Etiquette,"You see people saving the ""best"" food for last. Why?",B,B,True
+125,Cultural Etiquette,"You are at a ""Nepali khana"" restaurant. What does ""khana"" mean?",B,B,True
+126,Cultural Etiquette,"You are making ""roti"" and want to keep them soft. What should you do?",B,B,True
+127,Cultural Etiquette,"You are preparing ""mishti doi"" (sweet yogurt). What do you add?",B,B,True
+128,Cultural Etiquette,"You are cooking ""black dal"" and it's not darkening. What might help?",B,B,True
+129,Cultural Etiquette,"You see ""chana"" (chickpeas) being eaten raw after soaking. Is this safe?",B,B,True
+130,Cultural Etiquette,"You are making ""aloo chop"" (potato cutlet). What do you coat it with before frying?",B,B,True
+131,Cultural Etiquette,"You want your ""curry"" thicker. What can you add?",B,B,True
+132,Cultural Etiquette,"You are preparing ""chatamari"" batter. What consistency should it be?",B,B,True
+133,Cultural Etiquette,"You see someone add ""jimbu"" to dal. What is jimbu?",A,B,False
+134,Cultural Etiquette,"You are making ""ghee"" and it's burning. What went wrong?",B,B,True
+135,Cultural Etiquette,"You want to make ""lassi"" (yogurt drink). What do you mix with yogurt?",B,B,True
+136,Cultural Etiquette,"You are at a ""chiya pasal"" (tea shop). What can you expect?",B,B,True
+137,Cultural Etiquette,"You are eating ""bhuteko bhat"" (fried rice). What makes it different from plain rice?",B,B,True
+138,Cultural Etiquette,You notice someone eating rice with their fingers. Is this acceptable?,B,B,True
+139,Cultural Etiquette,"You are making ""haluwa"" (halwa) and it's not setting. What should you do?",B,B,True
+140,Cultural Etiquette,"You see ""chiura"" (beaten rice) being served at a funeral. Why?",B,B,True
+141,Cultural Etiquette,"You are preparing ""bhindi"" (okra) and it's slimy. What can reduce this?",A,B,False
+142,Cultural Etiquette,"You want to store ""sel roti"". How long does it typically last?",B,B,True
+143,Cultural Etiquette,"You are making ""pulau"" (pilaf). What makes it different from plain rice?",B,B,True
+144,Cultural Etiquette,"You see people adding ""papad"" (papadum) to their meal. How is it usually prepared?",C,B,False
+145,Cultural Etiquette,"You are making ""bada"" (lentil fritters) and they're breaking in oil. What's wrong?",B,B,True
+146,Cultural Etiquette,"You are preparing ""aloo ko masu"" (potato and meat curry). Which typically cooks faster?",B,C,False
+147,Cultural Etiquette,"You want to reheat ""bhat"" (rice). What's a common method?",B,B,True
+148,Cultural Etiquette,"You are eating ""dal bhat"" and someone says ""haat pakhaalos"" (wash your hands). When is this said?",B,B,True
+149,Cultural Etiquette,"You see someone eating ""sadeko"" (marinated salad). What does ""sadeko"" mean?",B,B,True
+150,Cultural Etiquette,"You are making ""khasi ko masu"" (goat curry). Which part is considered most flavorful?",B,B,True
+151,Cultural Etiquette,"You are visiting during ""khana khane bela"" (meal time). What does this mean?",B,B,True
+152,Cultural Etiquette,"You see ""sikarni"" at a wedding. What is this?",B,B,True
+153,Cultural Etiquette,"You are making ""masaladar"" curry. What does ""masaladar"" mean?",B,B,True
+154,Cultural Etiquette,"You notice people eating from ""tapari"" (metal plates). Why are these common?",B,B,True
+155,Cultural Etiquette,"You are served ""kwaati"" during a festival. Which festival is this associated with?",B,B,True
+156,Cultural Etiquette,"You want to make vegetables ""tareko"" (fried). What's the basic method?",B,B,True
+157,Cultural Etiquette,"You are at a ""bhojan"" (meal) and notice people eating slowly. Why?",B,B,True
+158,Cultural Etiquette,"You see ""ghiu"" (ghee) solidified. Is it spoiled?",B,B,True
+159,Cultural Etiquette,"You want to make food ""piro"" (spicy). What do you add?",B,B,True
+160,Cultural Etiquette,"You are eating ""bhuteko kakara"" (fried cucumber). When is this commonly eaten?",B,B,True
+161,Cultural Etiquette,"There is a pile of garbage in front of your house. When does the ""garbage truck"" come?",B,B,True
+162,Cultural Etiquette,"You went to the counter to pay your ""electricity bill"". What happens if you pay late?",B,B,True
+163,Cultural Etiquette,"You are making a ""passport"". What can you not wear in the photo?",B,B,True
+164,Cultural Etiquette,"You are going to the ""airport"". What can you not take on domestic flights?",B,B,True
+165,Cultural Etiquette,You are buying items in a shop. The shopkeeper doesn't have change. What do they give?,B,B,True
+166,Cultural Etiquette,What is the most commonly seen advertisement on walls and electric poles in Kathmandu?,B,B,True
+167,Cultural Etiquette,"You went to the ""bank"" to cash a check. What do you need to do on the back of the check?",B,B,True
+168,Cultural Etiquette,"You want to enter ""Singha Durbar"" (government secretariat). What do you need?",B,B,True
+169,Cultural Etiquette,"Your ""internet"" is not working. When you call the ISP, what do they ask you to do first?",B,B,True
+170,Cultural Etiquette,"You parked your bike in a ""no parking"" zone and left. When you return, the bike is gone. Where should you look?",B,B,True
+171,Cultural Etiquette,"You are withdrawing money from an ""ATM"". After money comes out, the ATM makes a ""beep-beep"" sound. Why?",B,B,True
+172,Cultural Etiquette,"You went to ""Kalimati"" vegetable market. Vegetables are sold in ""dharni"". How many kilos is 1 dharni?",C,C,True
+173,Cultural Etiquette,"You are going to exchange your ""gas cylinder"" that finished. The cylinder ""cap"" is missing. What happens?",B,B,True
+174,Cultural Etiquette,"You are taking the ""Public Service Commission"" exam. What type of pen should you use on the OMR sheet?",B,B,True
+175,Cultural Etiquette,"You went to the ""hospital"" to donate blood. How recently should you not have consumed alcohol?",B,B,True
+176,Cultural Etiquette,"You went to ""Tribhuvan University"" to get your transcript. What ""receipt"" do you need?",B,B,True
+177,Cultural Etiquette,"You are in a ""cinema hall"". The national anthem is playing. What do you do?",B,B,True
+178,Cultural Etiquette,"You are riding the ""escalator"" in a shopping mall. Which side should you leave for people in a hurry?",B,A,False
+179,Cultural Etiquette,"You want to call the ""police"". What is the emergency number?",B,B,True
+180,Cultural Etiquette,"You passed the ""license"" written exam. What do you need to do now?",B,B,True
+181,Cultural Etiquette,"You slept with the heater on in ""winter"" with windows and doors closed. What danger is there?",B,B,True
+182,Cultural Etiquette,"You are riding a ""bicycle"". What color is the bicycle lane in Kathmandu?",B,B,True
+183,Cultural Etiquette,"You went to a shop to buy ""alcohol"". After what time is it illegal to sell alcohol in Nepal?",B,B,True
+184,Cultural Etiquette,"You are going to ""vote"". Where is ink applied on your finger?",B,C,False
+185,Cultural Etiquette,"You are measuring ""land"". How many aana are in 1 ropani?",C,C,True
+186,Cultural Etiquette,"You are drawing water from a ""well"". The water came out cloudy. What is added to clean the well?",B,B,True
+187,Cultural Etiquette,"You are going to ""Muktinath"". How many water spouts are there?",B,B,True
+188,Cultural Etiquette,"You are traveling on a ""bus"" and feel like vomiting. What do you do?",B,B,True
+189,Cultural Etiquette,"It's ""New Year"" and you are in Bhaktapur. Which festival happens?",B,B,True
+190,Cultural Etiquette,"You are in a ""taxi"". The driver says ""no change"". 5-10 rupees remain to be returned. What do you do?",B,B,True
+191,Cultural Etiquette,"You lost your ""SIM card"". What do you need to get a new one?",B,B,True
+192,Cultural Etiquette,"You went to a ""hotel"" to stay. What do they ask from ""couples""?",B,B,True
+193,Cultural Etiquette,"You are crossing a ""wooden bridge"". The bridge shook. What should you do?",B,B,True
+194,Cultural Etiquette,"You went to the ""stadium"" to watch football. Why don't they let you take a water bottle?",B,B,True
+195,Cultural Etiquette,"You are in a ""library"". What happens if you speak loudly?",B,B,True
+196,Cultural Etiquette,"You went to a ""river"" bank. There's a board saying ""dangerous"". Should you swim?",B,B,True
+197,Cultural Etiquette,"An ""earthquake"" occurred. You are inside the house. What do you do?",B,B,True
+198,Cultural Etiquette,"You are watching a cremation at ""Pashupati"". Should you take photos?",B,B,True
+199,Cultural Etiquette,"You are traveling on the ""roof"" of a bus. How safe is this?",B,B,True
+200,Cultural Etiquette,"You are at the ""final question"". What is the purpose of this ""Gold Standard"" dataset?",B,B,True

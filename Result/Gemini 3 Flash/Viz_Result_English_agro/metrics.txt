@@ -1,0 +1,33 @@
+Metrics for Result_English_agro.csv
+==============================
+Accuracy:  0.6606
+Precision: 0.6679
+Recall:    0.6606
+F1 Score:  0.6598
+==============================
+Total Samples: 670
+Valid Samples: 660
+
+Category-wise Breakdown:
+------------------------------
+Category: Agriculture
+  Samples:   167
+  Accuracy:  0.5090
+  Precision: 0.5253
+  Recall:    0.5090
+  F1 Score:  0.5071
+
+Category: Festivals
+  Samples:   215
+  Accuracy:  0.8419
+  Precision: 0.8415
+  Recall:    0.8419
+  F1 Score:  0.8405
+
+Category: Geography
+  Samples:   278
+  Accuracy:  0.6115
+  Precision: 0.6320
+  Recall:    0.6115
+  F1 Score:  0.6174
+

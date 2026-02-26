@@ -1,0 +1,33 @@
+Metrics for Result_Romanized_agro.csv
+==============================
+Accuracy:  0.4940
+Precision: 0.4821
+Recall:    0.4940
+F1 Score:  0.4843
+==============================
+Total Samples: 670
+Valid Samples: 662
+
+Category-wise Breakdown:
+------------------------------
+Category: Agriculture
+  Samples:   165
+  Accuracy:  0.3636
+  Precision: 0.3917
+  Recall:    0.3636
+  F1 Score:  0.3614
+
+Category: Festivals
+  Samples:   221
+  Accuracy:  0.5339
+  Precision: 0.5050
+  Recall:    0.5339
+  F1 Score:  0.5036
+
+Category: Geography
+  Samples:   276
+  Accuracy:  0.5399
+  Precision: 0.5753
+  Recall:    0.5399
+  F1 Score:  0.5506
+

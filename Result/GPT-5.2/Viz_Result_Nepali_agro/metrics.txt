@@ -1,0 +1,33 @@
+Metrics for Result_Nepali_agro.csv
+==============================
+Accuracy:  0.7537
+Precision: 0.7609
+Recall:    0.7537
+F1 Score:  0.7481
+==============================
+Total Samples: 670
+Valid Samples: 670
+
+Category-wise Breakdown:
+------------------------------
+Category: Agriculture
+  Samples:   168
+  Accuracy:  0.5298
+  Precision: 0.5627
+  Recall:    0.5298
+  F1 Score:  0.5222
+
+Category: Festivals
+  Samples:   223
+  Accuracy:  0.8924
+  Precision: 0.8929
+  Recall:    0.8924
+  F1 Score:  0.8911
+
+Category: Geography
+  Samples:   279
+  Accuracy:  0.7778
+  Precision: 0.7844
+  Recall:    0.7778
+  F1 Score:  0.7655
+

@@ -1,0 +1,671 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Festivals,What is the tenth day of Dashain called?,B,B,True
+2,Festivals,On which day is the dog worshipped in Tihar?,B,B,True
+3,Festivals,What is used to apply tika in Dashain?,A,B,False
+4,Geography,Which is the easternmost district of Nepal?,B,C,False
+5,Geography,In which region of Nepal is rice cultivated the most?,C,C,True
+6,Festivals,Where is Indra Jatra mainly celebrated?,B,B,True
+7,Agriculture,What is the main season for planting rice?,B,B,True
+8,Festivals,For how many days is jamara grown in Dashain?,C,C,True
+9,Geography,Which number province is Bagmati Province?,C,C,True
+10,Festivals,On which day of Tihar is Bhai Tika celebrated?,D,D,True
+11,Geography,Which is the westernmost district of Nepal?,C,C,True
+12,Agriculture,In which season is rice crop harvested?,C,C,True
+13,Festivals,Where is Bisket Jatra mainly celebrated?,B,B,True
+14,Festivals,What is the first day of Dashain called?,A,A,True
+15,Agriculture,In which season is wheat crop planted?,C,C,True
+16,Geography,In which province does Jhapa district fall?,A,A,True
+17,Festivals,On which day does Phulpati come in Dashain?,C,C,True
+18,Geography,In which region is Chitwan National Park located?,C,D,False
+19,Festivals,What is kept in the kalash during Dashain?,B,B,True
+20,Geography,How many districts are there in Kathmandu valley?,B,B,True
+21,Festivals,For how many days is Indra Jatra celebrated?,C,C,True
+22,Agriculture,In which season is maize crop mainly planted?,B,B,True
+23,Geography,In which district does Dhaulagiri mountain fall?,A,A,True
+24,Festivals,On which day does the Deusi tradition occur in Tihar?,C,B,False
+25,Geography,In which district is Lumbini located?,A,A,True
+26,Festivals,What is the ninth day of Dashain called?,B,B,True
+27,Geography,How many provinces are there in Nepal?,C,C,True
+28,Agriculture,What must be done in the field before planting rice?,B,T,False
+29,Festivals,What is fed to crows on Kaag Tihar?,B,C,False
+30,Geography,Sagaramaathaa raashtriya nikunyja kuna jillaamaa pardachha?,A,A,True
+31,Festivals,Dashaimmaa aashtameeko dina ke garinchha?,B,B,True
+32,Geography,Ilaama jillaako pashchimamaa kuna jillaa pardachha?,B,D,False
+33,Agriculture,Taraaee kshetramaa warshamaa kati pataka dhaana lagaauna sakinchha?,B,B,True
+34,Festivals,Tihaaramaa gharamaa battee baalne mukhya dina kuna ho?,C,C,True
+35,Geography,Raaraa taala kuna jillaamaa awasthita chha?,B,B,True
+36,Festivals,Bhaaiteekaamaa dideebahineele daaibhaailaaee ke lagaaidinchhan?,B,B,True
+37,Geography,Nepaalako taraaee kshetra kuna dishaamaa phailieko chha?,B,B,True
+38,Festivals,Bisketa jaatraa nayaan warshako kati dina aghi suru hunchha?,D,D,True
+39,Agriculture,Gahunko baalee kuna mausamamaa kaatinchha?,B,B,True
+40,Geography,Koshee pradesha pahile kuna nambarako pradesha thiyo?,A,A,True
+41,Festivals,Dashaimmaa teekaa lagaaundaa saathamaa ke diinchha?,C,C,True
+42,Geography,Butawala kuna pradeshako mukhya shahara ho?,B,B,True
+43,Festivals,Tihaarako samayamaa mausama kasto hunchha?,B,B,True
+44,Agriculture,Manasuna mausama nepaalamaa kuna mahinaamaa suru hunchha?,C,C,True
+45,Geography,Mustaanga jillaa kuna kshetramaa pardachha?,C,C,True
+46,Festivals,Dashaim parwa kati dinasamma manaainchha?,C,C,True
+47,Geography,Makaalu himaala nepaalako kati nambarako aglo himaala ho?,C,C,True
+48,Festivals,Indrajaatraamaa kumaareeko rathayaatraa hunchha ki hundaina?,A,A,True
+49,Agriculture,Makai baalee kaatne mukhya samaya kuna ho?,C,C,True
+50,Geography,Dhanakutaa jillaa kuna pradeshamaa pardachha?,A,A,True
+51,Festivals,Dashaimko phoolapaatee kahaanbaata lyaainchha?,A,A,True
+52,Geography,Nepaalako sabaibhandaa thoolo taraaee jillaa kuna ho?,C,D,False
+53,Festivals,Tihaaramaa kukura ra gaaeelaaee phoolako maalaa kina lagaainchha?,B,B,True
+54,Agriculture,Aalu baalee kuna mausamamaa lagaainchha?,C,D,False
+55,Geography,Annapoorna smrakshana kshetra mukhyath kuna jillaamaa pardachha?,D,D,True
+56,Festivals,Dashaimmaa bokaa kaatne paramparaa kina chha?,B,B,True
+57,Geography,Bardiyaa raashtriya nikunyja kuna pradeshamaa pardachha?,B,B,True
+58,Festivals,Bhaaiteekaamaa dideebahineele daaibhaailaaee ke dinchhan?,C,D,False
+59,Geography,Sunakoshee nadee kuna pradeshabaata bagdachha?,C,C,True
+60,Agriculture,Dhaanako kheteemaa paaneeko aawashyakataa kina hunchha?,D,D,True
+61,Festivals,Tihaarako antima dinalaaee ke bhaninchha?,A,A,True
+62,Geography,Koshee nadeemaa kati wataa mukhya sahaayaka nadeeharoo chhan?,B,B,True
+63,Festivals,Dashaimko samayamaa jamaraa kina raakhinchha?,D,D,True
+64,Geography,Lalitapura jillaa kuna pradeshamaa pardachha?,A,A,True
+65,Agriculture,Nepaalamaa dhaanako mukhya baaleeko mausama kuna ho?,B,B,True
+66,Festivals,Indrajaatraa kuna dewataako sammaanamaa manaainchha?,C,C,True
+67,Geography,Moranga jillaa kuna pradeshamaa pardachha?,A,A,True
+68,Festivals,Tihaaramaa gharako dhokaamaa ranggolee kina banaainchha?,D,D,True
+69,Agriculture,Toree baalee kuna mausamamaa lagaainchha?,C,C,True
+70,Geography,Sarlaahee jillaa kuna pradeshamaa pardachha?,A,A,True
+71,Festivals,Bisketa jaatraamaa ratha taanne paramparaa chha ki chhaina?,A,A,True
+72,Geography,Hetaumdaa kuna pradeshamaa pardachha?,A,A,True
+73,Festivals,Dashaimko mahaanawameemaa kuna deweeko poojaa garinchha?,C,C,True
+74,Agriculture,Gahun baalee nepaalako kuna kshetramaa badhee ubjanee hunchha?,C,C,True
+75,Geography,Bajhaanga jillaa kuna pradeshamaa pardachha?,A,A,True
+76,Festivals,Tihaarako tesro dina saanjhamaa kuna deweeko poojaa garinchha?,C,C,True
+77,Geography,Gandakee nadee kuna himaalabaata niskanchha?,A,B,False
+78,Festivals,Dashaimmaa kalashamaa bauddha dharma maanneharoole ke raakhchhan?,A,C,False
+79,Agriculture,Nepaalamaa kuna baaleelaaee nagadebaalee bhaninchha?,C,C,True
+80,Geography,Kaathamaadaum upatyakaako ausata uchaai kati chha?,C,C,True
+81,Festivals,Kaaga tihaaramaa kaagalaaee khaanaa dinuko artha ke ho?,A,A,True
+82,Geography,Daanga jillaa kuna pradeshamaa pardachha?,A,A,True
+83,Festivals,Indrajaatraamaa yesimko naacha hunchha ki hundaina?,A,A,True
+84,Agriculture,Manasuna sakiepachhi kuna baalee ropine chalana chha?,B,B,True
+85,Geography,Sagaramaathaa himaala kati mitara aglo chha?,C,A,False
+86,Geography,Nepaalako sabaibhandaa aglo thaaun kuna ho?,A,A,True
+87,Festivals,Tihaaramaa battee baalnuko mukhya kaarana ke ho?,B,B,True
+88,Agriculture,Dhaana ropnuaghi biu kasaree tayaara paarinchha?,B,B,True
+89,Geography,Kanychanapura jillaa kuna pradeshamaa pardachha?,A,A,True
+90,Festivals,Bhaaiteekaamaa daaibhaaile dideebahineelaaee ke dinchhan?,B,B,True
+91,Geography,Karnaalee nadee kuna pradeshako mukhya nadee ho?,A,A,True
+92,Festivals,Dashaimko samayamaa nepaalamaa mausama kasto hunchha?,C,C,True
+93,Agriculture,Taraaeemaa dhaanako baalee warshamaa kati pataka kaatinchha?,B,B,True
+94,Geography,Lumbinee pradeshako raajadhaanee kahaan chha?,C,C,True
+95,Festivals,Bisketa jaatraa kati dinasamma manaainchha?,C,C,True
+96,Geography,Naaraayanee nadeeko arko naama ke ho?,B,B,True
+97,Festivals,Tihaaramaa gowardhana poojaa kuna dina garinchha?,B,B,True
+98,Agriculture,Kaphee baalee nepaalako kuna jillaamaa badhee ubjanee hunchha?,B,B,True
+99,Geography,Rukuma jillaa kuna pradeshamaa pardachha?,B,A,False
+100,Festivals,Dashaimko ashtameeko dina kanyaa kina bhoja garaainchha?,B,D,False
+101,Geography,Nepaalaganyja kuna pradeshako pramukha shahara ho?,A,A,True
+102,Festivals,Indrajaatraamaa indrako dhajaa kina gaadinchha?,D,D,True
+103,Agriculture,Hiunde baalee bhannaale ke bujhinchha?,D,D,True
+104,Geography,Saptakoshee nadeemaa kuna-kuna nadeeharoo milchhan?,A,A,True
+105,Festivals,Tihaaramaa kukurako poojaa kina garinchha?,D,D,True
+106,Geography,Mahaabhaarata shrrimkhalaa kuna kshetra ra kuna kshetrako beechamaa pardachha?,A,B,False
+107,Festivals,Dashaimko dasaim dina teekaa lagaaune chalanako suruwaata kasale garnubhayo?,D,D,True
+108,Agriculture,Nepaalamaa Agriculture mausama mukhyath kuna kuraamaa nirbhara chha?,D,D,True
+109,Geography,Janakapura kuna pradeshako raajadhaanee ho?,A,A,True
+110,Festivals,Bhaaiteekaa parwa mukhyath kuna sambandhalaaee baliyo banaaunchha?,C,C,True
+111,Geography,Nepaalako dakshinee simaanaamaa kuna desha chha?,B,B,True
+112,Festivals,Tihaarako selarotee kina banaainchha?,D,D,True
+113,Agriculture,Kodo ra phaapara kuna mausamako baalee hun?,A,A,True
+114,Geography,Nuwaakota jillaa kuna pradeshamaa pardachha?,A,A,True
+115,Festivals,Dashaimko phoolapaateemaa ke-ke cheejaharoo lyaainchha?,A,A,True
+116,Geography,Kaaskee jillaa kuna pradeshamaa pardachha?,A,A,True
+117,Festivals,Indrajaatraamaa kumaaree ganesha ra bhairawako ratha nikaalinchha ki nikaalindaina?,A,A,True
+118,Agriculture,Nepaalamaa chiyaako khetee mukhyath kuna kshetramaa garinchha?,B,B,True
+119,Geography,Nepaalako uttaree simaanaamaa kuna desha chha?,B,B,True
+120,Festivals,Bisketa jaatraamaa thoolo ratha kahaan taaninchha?,B,B,True
+121,Geography,Khaptada raashtriya nikunyja kuna pradeshamaa awasthita chha?,A,A,True
+122,Festivals,Tihaarako samayamaa gharamaa bhittaachitra banaaune paramparaa chha ki chhaina?,D,B,False
+123,Agriculture,Nepaalamaa jaadoyaamamaa taapakrama kama hundaa kuna baalee lagaainchha?,B,B,True
+124,Geography,Sindhulee jillaa kuna pradeshamaa pardachha?,A,A,True
+125,Festivals,Dashaimmaa teekaa ra jamaraa kati dinasamma lagaaune chalana chha?,B,B,True
+126,Geography,Parwata jillaa kuna pradeshamaa pardachha?,A,A,True
+127,Festivals,Kaaga tihaaradekhi bhaaiteekaasamma tihaara kati dina laagchha?,C,C,True
+128,Agriculture,Dhaana ropne khetamaa paanee bharera kina raakhinchha?,D,D,True
+129,Geography,Naaraayanee nadee kuna-kuna pradeshabaata bagdachha?,C,C,True
+130,Festivals,Indrajaatraamaa lakhe naacha hunchha ki hundaina?,A,A,True
+131,Geography,Dhaadinga jillaa kuna pradeshamaa pardachha?,A,A,True
+132,Festivals,Tihaaramaa gaaeelaaee kina poojaa garinchha?,D,D,True
+133,Agriculture,Nepaalamaa taraaee kshetralaaee khaadyaanna bhandaara kina bhaninchha?,A,A,True
+134,Geography,Surkheta kuna pradeshako raajadhaanee ho?,A,A,True
+135,Festivals,Dashaimmaa mahaaashtamee ra mahaanawameeko dina kuna kuraako wishesha mahatwa hunchha?,D,D,True
+136,Geography,Gosaainkunda kuna jillaamaa awasthita chha?,A,A,True
+137,Festivals,Bhaaiteekaamaa daaibhaaile dideebahineelaaee ke bhandai dakshinaa dinchhan?,A,D,False
+138,Agriculture,Makaiko baalee tayaara huna kati mahinaa laagchha?,C,C,True
+139,Geography,Raaptee nadee kuna pradeshabaata bagdachha?,C,A,False
+140,Festivals,Bisketa jaatraamaa ratha taaneko awasaramaa ke hunchha?,A,D,False
+141,Geography,Syaangjaa jillaa kuna pradeshamaa pardachha?,A,A,True
+142,Festivals,Tihaarako paanchaum dina daaibhaaile dideebahineelaaee ke lagaaidinchhan?,C,C,True
+143,Agriculture,Nepaalamaa mukhya khaadyaanna baalee kuna ho?,C,C,True
+144,Geography,Gorakhaa jillaa kuna pradeshamaa pardachha?,A,A,True
+145,Festivals,Dashaimko ghatasthaapanaa kina garinchha?,D,D,True
+146,Geography,Baanke jillaa kuna pradeshamaa pardachha?,A,A,True
+147,Festivals,Indrajaatraa mukhyath kuna samudaayale manaaunchha?,A,A,True
+148,Agriculture,Nepaalamaa dhaanako biu amkuraauna kati dina laagchha?,A,A,True
+149,Geography,Kapilawastu jillaa kuna pradeshamaa pardachha?,A,A,True
+150,Festivals,Tihaaramaa deusee-bhailo khelne paramparaa kuna dinadekhi suru hunchha?,A,A,True
+151,Geography,Mahaakaalee nadee nepaalako kuna simaanaamaa bagdachha?,B,B,True
+152,Festivals,Dashaimko teekaamaa haledo kina misaainchha?,B,B,True
+153,Agriculture,Taraaee kshetramaa dhaanako utpaadana kina badhee hunchha?,A,D,False
+154,Geography,Rasuwaa jillaa kuna pradeshamaa pardachha?,A,A,True
+155,Festivals,Bisketa jaatraamaa linggo kina gaadinchha?,D,D,True
+156,Geography,Lamajunga jillaa kuna pradeshamaa pardachha?,A,A,True
+157,Festivals,Tihaaramaa gharako dhokaamaa maineeko paailaa kina banaainchha?,B,B,True
+158,Agriculture,Nepaalamaa kaagatee ra suntalaa kuna kshetramaa badhee ubjanee hunchha?,B,B,True
+159,Geography,Sindhupaalchoka jillaa kuna pradeshamaa pardachha?,A,A,True
+160,Festivals,Dashaimko samayamaa nepaaleeharoo kina aaphno ghara pharkanchhan?,D,B,False
+161,Geography,Phewaa taala kuna jillaamaa awasthita chha?,A,A,True
+162,Festivals,Indrajaatraamaa kumaareelaaee rathamaa raakhnuko artha ke ho?,A,A,True
+163,Agriculture,Dhaanako baalee tayaara huna kati mahinaa laagchha?,B,B,True
+164,Geography,Dolakhaa jillaa kuna pradeshamaa pardachha?,A,A,True
+165,Festivals,Tihaarako chautho dinalaaee gowardhana poojaa kina bhaninchha?,D,D,True
+166,Geography,Nepaalako himaalee kshetra kuna dishaamaa phailieko chha?,B,B,True
+167,Festivals,Dashaimmaa nawadurgaako poojaa kina garinchha?,D,D,True
+168,Agriculture,Pahaadee kshetramaa khetee gardaa mukhya samasyaa ke ho?,D,D,True
+169,Geography,Bardiyaa jillaa kuna pradeshamaa pardachha?,A,A,True
+170,Festivals,Bhaaiteekaamaa dideebahineele daaibhaailaaee teekaa lagaaune kramamaa ke bhanchhan?,B,B,True
+171,Geography,Raamechhaapa jillaa kuna pradeshamaa pardachha?,A,A,True
+172,Festivals,Tihaaramaa ghara saphaa garera sajaaune mukhya kaarana ke ho?,D,B,False
+173,Agriculture,Makaiko baalee nepaalako kuna kshetramaa sabaibhandaa badhee ubjanee hunchha?,B,B,True
+174,Geography,Koshee pradeshako raajadhaanee kahaan chha?,B,B,True
+175,Festivals,Dashaimmaa teekaa lagaaune mukhya dina kuna ho?,D,D,True
+176,Festivals,Dashaimmaa jamaraa raakhne paramparaa kuna dinabaata suru hunchha?,B,B,True
+177,Festivals,Dashaimmaa jamaraa praayh kahaan raakhinchha?,C,C,True
+178,Festivals,Dashaimmaa ghara pharkane paramparaa mukhyath kesanga sambandhita chha?,C,C,True
+179,Festivals,Dashaimmaa durgaa deweeko kuna roopako poojaa garinchha?,C,C,True
+180,Festivals,Teekaamaa prayoga hune rmga keko prateeka ho?,B,B,True
+181,Festivals,Dashaimmaa jamaraako rmga kasto hunchha?,D,C,False
+182,Festivals,Dashaimmaa maanyajanabaata teekaa lagaaune paramparaako artha ke ho?,B,B,True
+183,Festivals,Dashaimmaa kuna dina pashu bali diinchha?,C,B,False
+184,Festivals,Dashaim kati dinasamma manaainchha?,C,C,True
+185,Festivals,Kaaga tihaara kuna dina manaainchha?,A,A,True
+186,Festivals,Kukura tihaaramaa kukuralaaee ke lagaainchha?,B,B,True
+187,Festivals,Lakshmee poojaa kuna dina parchha?,C,C,True
+188,Festivals,Tihaaramaa gaaeeko poojaa kina garinchha?,A,A,True
+189,Festivals,Bhaaiteekaamaa bahineele daajubhaailaaee ke dinchhin?,B,B,True
+190,Festivals,Bhaaiteekaamaa prayoga hune teekaamaa kati rmga hunchhan?,C,C,True
+191,Festivals,Tihaaramaa deusee–bhailo kina khelinchha?,B,B,True
+192,Festivals,Deusee–bhailo kuna samayamaa khelinchha?,C,C,True
+193,Festivals,Tihaara kuna ritusanga sambandhita chha?,C,C,True
+194,Festivals,Tihaaramaa deepa baalnuko mukhya artha ke ho?,B,B,True
+195,Festivals,Indra jaatraa mukhyath kuna saharamaa manaainchha?,C,C,True
+196,Festivals,Indra jaatraamaa poojaa garine dewataa ko hun?,C,C,True
+197,Festivals,Indra jaatraamaa dekhaaine jeewita dewee ko hun?,C,C,True
+198,Festivals,Indra jaatraa kuna mahinaamaa parchha?,C,C,True
+199,Festivals,Indra jaatraamaa ke taanne chalana chha?,A,A,True
+200,Festivals,Bisketa jaatraa kuna saharamaa manaainchha?,B,B,True
+201,Festivals,Bisketa jaatraa kuna nayaan warshasanga sambandhita chha?,A,A,True
+202,Festivals,Bisketa jaatraamaa taanine ratha kasako ho?,B,B,True
+203,Festivals,Bisketa jaatraako mukhya aakarshana ke ho?,B,B,True
+204,Festivals,Bisketa jaatraa kuna mahinaamaa manaainchha?,B,B,True
+205,Festivals,Machchhindranaatha jaatraa mukhyath kuna kshetramaa prasiddha chha?,C,C,True
+206,Festivals,Machchhindranaatha jaatraa kasasanga sambandhita chha?,A,A,True
+207,Festivals,Gaaee jaatraa kahile manaainchha?,C,C,True
+208,Festivals,Gaaee jaatraa mukhyath keko prateeka ho?,A,B,False
+209,Festivals,Seto machchhindranaatha jaatraa kuna saharamaa hunchha?,C,C,True
+210,Agriculture,Nepaalamaa dhaana ropaain mukhyath kuna mahinaamaa hunchha?,B,B,True
+211,Agriculture,Dhaana kuna ritumaa ropinchha?,B,B,True
+212,Agriculture,Gahun khetee kuna mausamamaa garinchha?,B,B,True
+213,Agriculture,Makai praayh kuna kshetramaa utpaadana hunchha?,D,B,False
+214,Agriculture,Taraaee kshetra nepaalakaa laagi kina mahatwapoorna chha?,C,C,True
+215,Agriculture,Dhaana bhitryaaune chaada kuna ho?,A,B,False
+216,Agriculture,Makai bhitryaaune samaya kuna ritumaa parchha?,B,A,False
+217,Agriculture,Nepaalamaa aalu badhee kuna kshetramaa phalchha?,B,B,True
+218,Agriculture,Warshaa ritu kuna mahinaabaata suru hunchha?,C,C,True
+219,Agriculture,Manasunale kuna kshetramaa badhee prabhaawa paarchha?,D,C,False
+220,Geography,Nepaalakaa kati bhaugolika kshetra chhan?,B,B,True
+221,Geography,Himaalee kshetrako mukhya wisheshataa ke ho?,B,B,True
+222,Geography,Taraaee kshetra kasto bhoobhaaga ho?,B,B,True
+223,Geography,Pahaadee kshetra kuna duee kshetrako beechamaa parchha?,A,A,True
+224,Geography,Jhaapaako pashchimamaa kuna jillaa parchha?,C,A,False
+225,Geography,Kailaaleeko pashchimamaa kuna jillaa chha?,B,B,True
+226,Geography,Kaathamaadaum kuna pradeshamaa parchha?,B,B,True
+227,Geography,Pokharaa kuna pradeshako sadaramukaama ho?,B,B,True
+228,Geography,Nepaalako sabaibhandaa thoolo jillaa kshetraphalakaa aadhaaramaa kuna ho?,A,A,True
+229,Geography,Himaala kshetrako janaghanatwa kasto hunchha?,C,C,True
+230,Geography,Taraaee kshetramaa badhee paaine nadee kuna prakaarakaa hun?,B,B,True
+231,Geography,Karnaalee nadee kuna kshetramaa bagchha?,C,C,True
+232,Geography,Sagaramaathaa kuna jillaamaa parchha?,A,A,True
+233,Festivals,Lakshmee poojaa tihaarako kuna dina garinchha?,C,C,True
+234,Festivals,Tihaaramaa gaaeeko poojaa kuna dina garinchha?,C,B,False
+235,Festivals,Dashaimmaa teekaa lagaaune krama kasaree hunchha?,A,A,True
+236,Festivals,Tihaarako paanchaum dina daaibhaailaaee dideebahineele ke lagaaidinchhan?,C,C,True
+237,Festivals,Dashaimmaa jamaraa kahaan raakhinchha?,B,T,False
+238,Festivals,Tihaaramaa gharako chaaraitira battee baalne chalana kina chha?,D,D,True
+239,Festivals,Dashaimmaa nawaraatriko artha ke ho?,D,A,False
+240,Festivals,Bisketa jaatraamaa sindura jaatraa kuna dina nikaalinchha?,D,D,True
+241,Festivals,Tihaaramaa maha panychaka bhannaale ke bujhinchha?,B,B,True
+242,Festivals,Dashaimko wijayaa dashameemaa thoolaaharoole saanaaharoolaaee ke dinchhan?,A,A,True
+243,Festivals,Indrajaatraamaa daikinee naacha hunchha ki hundaina?,A,A,True
+244,Festivals,Tihaaramaa aaphantaharoolaaee phoolako maalaa kina diinchha?,B,B,True
+245,Festivals,Dashaimmaa phoolapaatee julusamaa ke-ke laginchha?,D,D,True
+246,Festivals,Bisketa jaatraamaa nayaan warshako swaagata kasaree garinchha?,D,D,True
+247,Festivals,Tihaarako kaaga tihaaramaa kaagalaaee khaanaa nadie ke hunchha bhanne wishwaasa chha?,A,D,False
+248,Festivals,Dashaimmaa kuna deweekaa nau roopako poojaa garinchha?,B,B,True
+249,Festivals,Indrajaatraamaa maajhee naacha hunchha ki hundaina?,A,B,False
+250,Festivals,Tihaaramaa gharako aanganamaa mandapa banaaune chalana chha ki chhaina?,D,B,False
+251,Festivals,Dashaimmaa saptameedekhi nawameesamma kasto poojaa hunchha?,B,B,True
+252,Festivals,Bisketa jaatraamaa pulsikisee bhanne ke ho?,A,B,False
+253,Festivals,Tihaaramaa kuna pashulaaee yamaraajako sawaaree maaninchha?,C,D,False
+254,Festivals,Dashaimko pahilo dina kalashamaa kati prakaarako maato raakhinchha?,C,D,False
+255,Festivals,Indrajaatraa sakiepachhi kumaareelaaee kahaan pharkaainchha?,A,A,True
+256,Festivals,Tihaarako bhaaiteekaamaa kati ranggako teekaa lagaainchha?,C,C,True
+257,Festivals,Dashaimmaa deweeko poojaa gardaa kuna phoolako mahatwa badhee hunchha?,B,B,True
+258,Festivals,Bisketa jaatraamaa pahaadamaa linggo gaadne thaaunlaaee ke bhaninchha?,B,T,False
+259,Festivals,Tihaaramaa lakshmee poojaako samayamaa gharamaa kasto waataawarana hunchha?,B,B,True
+260,Festivals,Dashaimko shashtheedekhi nawameesamma ke hunchha?,B,B,True
+261,Festivals,Indrajaatraamaa mukhya roopamaa kuna naachaharoo hunchhan?,B,T,False
+262,Festivals,Tihaaramaa dideebahineele daaibhaailaaee ke bhandai aasheerwaada dinchhan?,B,B,True
+263,Festivals,Dashaimmaa durgaa bhawaaneeko kati roopako poojaa garinchha?,D,D,True
+264,Festivals,Bisketa jaatraamaa linggo jhaardaa ke hunchha?,D,D,True
+265,Festivals,Tihaarako gowardhana poojaamaa ke poojaa garinchha?,C,C,True
+266,Festivals,Dashaimmaa wijayaa dashameeko dina ke wishesha hunchha?,D,C,False
+267,Festivals,Indrajaatraamaa raashtrapati waa pradhaanamantreele kumaareelaaee ke garchhan?,B,B,True
+268,Festivals,Tihaaramaa kuna raatamaa sabaibhandaa badhee battee baalinchha?,C,C,True
+269,Festivals,Dashaimmaa phoolapaatee aaundaa kasaree swaagata garinchha?,B,B,True
+270,Festivals,Bisketa jaatraamaa mahilaa ra purushale alaga-alaga ratha taanchhan ki sangai?,B,A,False
+271,Festivals,Tihaaramaa deusee khelneharoolaaee ke dine chalana chha?,B,B,True
+272,Festivals,Dashaimko mahaanawameemaa kuna kuraako bali diinchha?,B,B,True
+273,Festivals,Indrajaatraamaa pulukisee naacha ke pratinidhitwa garchha?,A,A,True
+274,Festivals,Tihaaramaa gharamaa lakshmeeko chihna ke banaainchha?,A,A,True
+275,Festivals,Dashaimmaa jamaraa kina pahemlo ra hariyo hunchha?,A,A,True
+276,Festivals,Bisketa jaatraamaa kuna dewataako moorti rathamaa raakhinchha?,A,A,True
+277,Festivals,Tihaarako kukura tihaaramaa kukuralaaee ke lagaainchha?,A,A,True
+278,Festivals,Dashaimmaa ghatasthaapanaamaa kalashamaa baaluwaa kina raakhinchha?,A,A,True
+279,Festivals,Indrajaatraamaa ganesha ra bhairawako ratha kasale taanchhan?,C,A,False
+280,Festivals,Tihaaramaa bhaaiteekaako dina daaibhaai nabhaekaa dideebahineele ke garchhan?,B,B,True
+281,Festivals,Dashaimko dasaim dina saanaaharoole thoolaaharoobaata ke linchhan?,B,B,True
+282,Festivals,Bisketa jaatraamaa linggo kati dina gaadera raakhinchha?,D,D,True
+283,Festivals,Tihaaramaa gaaee tihaarako dina gaaeelaaee ke khuwaainchha?,B,D,False
+284,Festivals,Dashaimmaa panychameeko dina ke garinchha?,B,B,True
+285,Festivals,Indrajaatraamaa kumaareeko ratha kuna-kuna thaaunmaa ghumaainchha?,B,B,True
+286,Festivals,Tihaarako lakshmee poojaamaa gharamaa kuna cheejako aawashyakataa parchha?,B,B,True
+287,Festivals,Dashaimmaa chhaitaum dinalaaee ke bhaninchha?,B,B,True
+288,Festivals,Bisketa jaatraamaa ratha rokimdaa ke hunchha?,B,B,True
+289,Festivals,Tihaarako deusee-bhailomaa geeta gaaundaa ke maagne garinchha?,B,B,True
+290,Festivals,Dashaimmaa mahaanawameeko dina kuna kuraa wishesha garinchha?,B,B,True
+291,Festivals,Indrajaatraamaa diunso ra belukee kasto kaaryakrama hunchha?,B,B,True
+292,Festivals,Tihaaramaa bhaaiteekaako teekaamaa kati ranggako prayoga garinchha?,C,C,True
+293,Festivals,Dashaimko phoolapaatee julusamaa kuna waadya bajaainchha?,B,T,False
+294,Festivals,Bisketa jaatraamaa nayaan warshako pahilo dina ke garinchha?,B,B,True
+295,Festivals,Tihaarako kaaga tihaaramaa kaagalaaee khaanaa kahaan raakhinchha?,B,B,True
+296,Festivals,Dashaimmaa teekaa lagaaundaa kasako haata mukhya maaninchha?,D,D,True
+297,Festivals,Indrajaatraamaa kumaareele dine darshanako mahatwa ke ho?,B,B,True
+298,Festivals,Tihaaramaa gowardhana poojaako dina ke wishesha banaainchha?,B,B,True
+299,Festivals,Dashaimmaa jamaraa kaatera kasalaaee dine chalana chha?,D,D,True
+300,Festivals,Bisketa jaatraamaa duee ratha kuna-kuna thaaunmaa pugdaa rassaakassee hunchha?,B,B,True
+301,Festivals,Tihaaramaa kukura tihaarako dina kukuralaaee kina wishesha maanyataa diinchha?,D,D,True
+302,Festivals,Dashaimko ashtameeko dina kanyaa bhoja gardaa kati janaa kanyaalaaee bhoja dine chalana chha?,C,A,False
+303,Festivals,Indrajaatraamaa dhajaa kahaan gaadinchha?,B,B,True
+304,Festivals,Tihaaramaa lakshmee poojaako raatamaa kasako aagamana hunchha bhanne wishwaasa chha?,B,B,True
+305,Festivals,Dashaimmaa dasaimko dina teekaa lagaaisakepachhi ke garinchha?,B,B,True
+306,Festivals,Bisketa jaatraamaa sindoora jaatraa kina nikaalinchha?,D,D,True
+307,Festivals,Tihaarako bhaaiteekaamaa dideebahineele daaibhaaiko aayu badhosa bhanera ke garchhan?,D,B,False
+308,Festivals,Dashaimko ghatasthaapanaako dina kati baje kalasha sthaapanaa garinchha?,A,A,True
+309,Festivals,Indrajaatraamaa yesim naachako artha ke ho?,C,A,False
+310,Festivals,Tihaarako paancha dinamaa kuna-kuna praaneeko poojaa garinchha?,B,B,True
+311,Festivals,Dashaimmaa wijayaa dashameeko dina kina wishesha maaninchha?,D,D,True
+312,Festivals,Bisketa jaatraamaa linggo jhaarnuko artha ke ho?,D,D,True
+313,Festivals,Tihaaramaa deusee kheldaa kasto geeta gaainchha?,B,B,True
+314,Festivals,Dashaimko mahaanawameeko dina durgaa bhawaaneelaaee ke chadhaainchha?,B,B,True
+315,Festivals,Indrajaatraamaa kumaareeko ratha taanne adhikaara kasalaaee hunchha?,B,C,False
+316,Festivals,Tihaarako gaaee tihaaramaa gaaeelaaee kina poojaa garinchha?,D,D,True
+317,Festivals,Dashaimmaa nawapatrikaa poojaa kina garinchha?,D,D,True
+318,Festivals,Bisketa jaatraamaa rathayaatraa kati dinasamma chalchha?,D,D,True
+319,Festivals,Tihaarako lakshmee poojaamaa gharako kuna thaaunmaa poojaa garinchha?,B,B,True
+320,Festivals,Dashaimko saptameeko dina phoolapaatee kina lyaainchha?,D,C,False
+321,Festivals,Indrajaatraamaa lakhe naachako pratinidhitwa ke ho?,A,C,False
+322,Festivals,Tihaarako bhaaiteekaamaa makaiko maalaa kina diinchha?,A,A,True
+323,Festivals,Dashaimmaa dasaimko dina aaphantako ghara kina jaane chalana chha?,B,T,False
+324,Festivals,Bisketa jaatraamaa khatyo kina banaainchha?,C,C,True
+325,Festivals,Tihaarako kaaga tihaaramaa kaagalaaee poojaa garnuko mukhya kaarana ke ho?,A,A,True
+326,Festivals,Dashaimko ashtameemaa kanyaa bhoja gardaa ke khuwaainchha?,B,B,True
+327,Festivals,Indrajaatraamaa daikinee naachamaa kati janaa sahabhaagee hunchhan?,C,A,False
+328,Festivals,Tihaarako gowardhana poojaamaa gobarako thupro kina banaainchha?,B,B,True
+329,Festivals,Dashaimmaa teekaa lagaaune samaya kati dinasamma hunchha?,B,B,True
+330,Festivals,Bisketa jaatraamaa sindoora jaatraa kina raato hunchha?,A,A,True
+331,Festivals,Tihaarako deusee-bhailomaa samooha banaaera kina hindne chalana chha?,D,D,True
+332,Festivals,Dashaimko nawameeko dina balidaana kina diinchha?,A,A,True
+333,Festivals,Indrajaatraamaa maajhee naacha ke pratinidhitwa garchha?,B,B,True
+334,Festivals,Tihaarako lakshmee poojaamaa kina dhanako deweeko poojaa garinchha?,D,D,True
+335,Festivals,Dashaimmaa ghatasthaapanaadekhi dasaimsamma jamaraa kina paanee diinchha?,D,D,True
+336,Festivals,Bisketa jaatraamaa duee rathako rassaakassee jitnuko artha ke ho?,B,B,True
+337,Festivals,Tihaarako bhaaiteekaamaa dideebahineele daaibhaaiko nidhaaramaa kati ranggako teekaa lagaaunchhan?,C,C,True
+338,Festivals,Dashaimko wijayaa dashameemaa thoolaaharoole saanaaharoolaaee kina dakshinaa dinchhan?,D,D,True
+339,Festivals,Indrajaatraamaa pulukisee naachako poshaaka kasto hunchha?,A,A,True
+340,Festivals,Tihaarako paancha dinamaa kuna dina sabaibhandaa badhee mahatwapoorna maaninchha?,C,D,False
+341,Festivals,Dashaimmaa phoolapaatee aaepachhi saptameedekhi ke suru hunchha?,B,B,True
+342,Festivals,Bisketa jaatraamaa linggo gaadieko thaaunmaa ke hunchha?,B,T,False
+343,Festivals,Tihaarako kukura tihaarako dina kukuralaaee kina wishesha khaanaa diinchha?,D,D,True
+344,Festivals,Dashaimko shashthee ra saptameeko dina ke garinchha?,B,B,True
+345,Festivals,Indrajaatraamaa kumaareeko darshana paauna kina maanisaharoo bheeda garchhan?,A,A,True
+346,Festivals,Tihaarako gaaee tihaaramaa gaaeeko poojaa gardaa ke chadhaainchha?,B,B,True
+347,Festivals,Dashaimko mahaanawameeko dina kina sabaibhandaa badhee balidaana diinchha?,B,B,True
+348,Festivals,Bisketa jaatraamaa nayaan warshako dina kasto waataawarana hunchha?,B,T,False
+349,Festivals,Tihaarako lakshmee poojaamaa gharako dhokaamaa kina maatoko diyo baalinchha?,B,T,False
+350,Geography,Nepaalako sabaibhandaa chhoto nadee kuna ho?,C,C,True
+351,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee taala chhan?,C,C,True
+352,Geography,Nepaalako ekamaatra jillaa jahaan chaarawatai mausama ekai dina dekhna sakinchha?,A,D,False
+353,Geography,Wishwako sabaibhandaa gahiro khaadala maariyaanaa bhandaa nepaalako kuna sthaana badhee uchaaimaa chha?,D,B,False
+354,Geography,Nepaalako kuna nadeele dishaa teena pataka badalchha?,B,B,True
+355,Geography,Nepaalako ekamaatra jillaa jahaan kunai pani nadee chhaina?,D,D,True
+356,Geography,Nepaalako kuna thaaunmaa ekai thaaunbaata himaala pahaada ra taraaee teenaiwataa dekhna sakinchha?,C,A,False
+357,Geography,Nepaalako kuna himaala ekadinamaa sabaibhandaa badhee maanchhe maareko rekarda chha?,A,B,False
+358,Geography,Nepaalako kuna jillaako naama ra tyahaanko mukhya nadeeko naama eutai chha?,C,B,False
+359,Geography,Nepaalako kuna taala hiundamaa poorna roopamaa jamchha?,A,C,False
+360,Geography,Nepaalako kuna sthaanamaa warshabhara kahilyai warshaa hundaina?,A,A,True
+361,Geography,Nepaalako kuna nadee wishwako sabaibhandaa chhito bagne nadeeharoomaa parchha?,C,C,True
+362,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee himaala chhan?,C,A,False
+363,Geography,Nepaalako kuna sthaanabaata aathawataa himashrrimkhalaa dekhna sakinchha?,A,C,False
+364,Geography,Nepaalako kuna nadeemaa suna paainchha bhanne prasiddha chha?,B,B,True
+365,Geography,Nepaalako kuna jillaako simaanaa paanchawataa jillaasanga jodieko chha?,D,B,False
+366,Geography,Nepaalako kuna taala raato ranggako dekhinchha?,A,C,False
+367,Geography,Nepaalako kuna guphaa eshiyaakai sabaibhandaa laamo chha?,B,B,True
+368,Geography,Nepaalako kuna thaaunlaaee nepaalako graanda kyaanyana bhaninchha?,A,A,True
+369,Geography,Nepaalako kuna sthaanamaa prithweeko chumbakeeya shoonya bindu chha?,C,C,True
+370,Geography,Nepaalako kuna himaalako naama praacheena smskritamaa rogako aushadhiko artha ho?,A,B,False
+371,Geography,Nepaalako kuna jillaamaa teenawataa jalawaayu kshetra ekai thaaunmaa paainchha?,B,A,False
+372,Geography,Nepaalako kuna nadeele pahaada kaatera baato banaaeko chha?,C,C,True
+373,Geography,Nepaalako kuna thaaunmaa jaminabaata aago niskanchha?,B,A,False
+374,Geography,Nepaalako kuna taalamaa maachhaa maatra hoina jalachara pani chhaina?,B,C,False
+375,Geography,Nepaalako kuna himaalamaa ajhasamma kohee chadheko chhaina?,A,A,True
+376,Geography,Nepaalako kuna sthaanamaa bhoomigata nadee chha?,C,A,False
+377,Geography,Nepaalako kuna jillaabaata sooryodaya ra sooryaasta duwai dekhna sakinchha?,A,A,True
+378,Geography,Nepaalako kuna nadeeko paanee chiso ra taato duwai hunchha?,C,A,False
+379,Geography,Nepaalako kuna jillaamaa haawaako gati sabaibhandaa badhee chha?,A,A,True
+380,Geography,Nepaalako kuna thaaunmaa paanee nabhaee jaminabaata tela niskanchha?,C,D,False
+381,Geography,Nepaalako kuna himaalako aakaara maachhaako puchchhara jasto chha?,A,A,True
+382,Geography,Nepaalako kuna thaaunmaa baaluwaako samudra chha?,D,D,True
+383,Geography,Nepaalako kuna nadeeko bagaai ulto dishaamaa hunchha?,B,A,False
+384,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee matha-gumbaa chhan?,A,B,False
+385,Geography,Nepaalako kuna taala wishwako sabaibhandaa aglo sthaanamaa awasthita chha?,A,A,True
+386,Geography,Nepaalako kuna sthaanamaa jamina hallirahanchha?,C,B,False
+387,Geography,Nepaalako kuna himaalamaa sabaibhandaa badhee mrityudara chha?,A,A,True
+388,Geography,Nepaalako kuna jillaamaa raatako aakaashamaa sabaibhandaa badhee taaraa dekhinchhan?,A,B,False
+389,Geography,Nepaalako kuna nadeemaa boldara ra dhunggaa sabaibhandaa badhee chha?,A,D,False
+390,Geography,Nepaalako kuna thaaunmaa paaneeko rangga nilo chha?,D,D,True
+391,Geography,Nepaalako kuna sthaanamaa praakritika pula chha?,B,C,False
+392,Geography,Nepaalako kuna jillaamaa baadala sabaibhandaa kama dekhinchha?,A,A,True
+393,Geography,Nepaalako kuna himaala aakaaramaa piraamida jasto chha?,A,A,True
+394,Geography,Nepaalako kuna nadeemaa sunaulo maachhaa paainchha?,A,A,True
+395,Geography,Nepaalako kuna thaaunmaa hareka dina bhookampa aaunchha?,A,C,False
+396,Geography,Nepaalako kuna jillaamaa hiun pare pani jamdaina?,B,D,False
+397,Geography,Nepaalako kuna sthaanamaa paanee maathi uklanchha?,A,A,True
+398,Geography,Nepaalako kuna nadeeko paanee garmeemaa chiso ra jaadomaa taato hunchha?,A,A,True
+399,Geography,Nepaalako kuna himaalako chuchuromaa helikaptara awatarana garna sakinchha?,C,A,False
+400,Geography,Nepaalako kuna jillaamaa chatyaanga sabaibhandaa badhee parchha?,A,B,False
+401,Geography,Nepaalako kuna taala maanisale banaaeko ho?,D,B,False
+402,Geography,Nepaalako kuna sthaanamaa duee mahaadeshako milana hunchha?,D,D,True
+403,Geography,Nepaalako kuna nadeeko naama pherieko chha?,A,B,False
+404,Geography,Nepaalako kuna jillaamaa raatako taapakrama dinabhandaa badhee hunchha?,C,D,False
+405,Geography,Nepaalako kuna thaaunmaa patthara tairanchha?,B,B,True
+406,Geography,Nepaalako kuna himaalamaa sabaibhandaa badhee himaskhalana hunchha?,B,D,False
+407,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee bhaashaa bolinchha?,D,A,False
+408,Geography,Nepaalako kuna sthaanamaa gurutwaakarshana shakti kama chha?,A,A,True
+409,Geography,Nepaalako kuna nadeemaa heeraa paainchha bhanne janawishwaasa chha?,B,B,True
+410,Geography,Nepaalako kuna jillaamaa bijuleeko chamaka sabaibhandaa badhee dekhinchha?,B,A,False
+411,Geography,Nepaalako kuna taala gaayaba hundai gairaheko chha?,D,A,False
+412,Geography,Nepaalako kuna sthaanamaa baraphako surunga chha?,B,A,False
+413,Geography,Nepaalako kuna himaalako uchaai hareka warsha badhiraheko chha?,A,A,True
+414,Geography,Nepaalako kuna jillaamaa barapha pare pani sadakamaa jamdaina?,A,A,True
+415,Geography,Nepaalako kuna nadeeko paanee raato ranggako chha?,A,C,False
+416,Geography,Nepaalako kuna sthaanamaa janggala ra himaala ekai thaaunmaa chhan?,D,D,True
+417,Geography,Nepaalako kuna jillaamaa haawaale smgeeta bajaaunchha?,A,D,False
+418,Geography,Nepaalako kuna taala aadhaa nepaalamaa aadhaa tibbatamaa chha?,A,A,True
+419,Geography,Nepaalako kuna sthaanamaa paaneeko bulabulaa aago baalchha?,A,C,False
+420,Geography,Nepaalako kuna himaala sabaibhandaa khataranaaka maaninchha?,B,B,True
+421,Geography,Nepaalako kuna jillaamaa chaarawatai dharmakaa pawitra sthala chhan?,D,B,False
+422,Geography,Nepaalako kuna nadeele rangga badalchha?,A,B,False
+423,Geography,Nepaalako kuna thaaunmaa baadalako samudra dekhna sakinchha?,A,A,True
+424,Geography,Nepaalako kuna jillaamaa praakritika taato paaneeko muhaana chha?,D,D,True
+425,Geography,Nepaalako kuna himaalako uchaaimaa wiwaada chha?,D,B,False
+426,Geography,Nepaalako kuna sthaanamaa jamina aaphai sarchha?,C,B,False
+427,Geography,Nepaalako kuna jillaamaa raatako aakaasha sabaibhandaa khullaa chha?,A,A,True
+428,Geography,Nepaalako kuna nadeemaa paanee ra barapha sangai bagchha?,D,C,False
+429,Geography,Nepaalako kuna taala wishwako sabaibhandaa gahiro himataala ho?,A,D,False
+430,Geography,Nepaalako kuna sthaanamaa haawaale chattaana kaateko chha?,D,A,False
+431,Geography,Nepaalako kuna himaalako naama naksaamaa pharaka chha?,B,A,False
+432,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee gleshiyara chhan?,C,A,False
+433,Geography,Nepaalako kuna nadeeko bagaai sabaibhandaa aniyamita chha?,A,A,True
+434,Geography,Nepaalako kuna thaaunmaa prithweeko chhaayaa dekhna sakinchha?,D,D,True
+435,Geography,Nepaalako kuna jillaamaa warshaayaamamaa pani dhoolo udchha?,A,A,True
+436,Geography,Nepaalako kuna himaala tibbatasanga badhee najika chha?,A,A,True
+437,Geography,Nepaalako kuna sthaanamaa jaminako taapakrama sabaibhandaa badhee chha?,A,A,True
+438,Geography,Nepaalako kuna nadeele sabaibhandaa badhee baadhee lyaaunchha?,A,A,True
+439,Geography,Nepaalako kuna jillaamaa chandramaako drishya sabaibhandaa spashta dekhinchha?,A,A,True
+440,Geography,Nepaalako kuna taala amoniyaako gandha aaunchha?,A,A,True
+441,Geography,Nepaalako kuna sthaanamaa jaminabaata dhuwaan niskanchha?,D,C,False
+442,Geography,Nepaalako kuna himaalamaa duee deshako simaanaa chha?,B,A,False
+443,Geography,Nepaalako kuna jillaamaa sabaibhandaa badhee himataala chhan?,A,B,False
+444,Geography,Nepaalako kuna nadeeko paaneemaa aushadheeya guna chha?,A,T,False
+445,Geography,Nepaalako kuna thaaunmaa haawaako taapakrama maainasamaa pugchha?,D,D,True
+446,Geography,Nepaalako kuna jillaamaa aakaashabaata barapha ra warshaa ekaisaatha parchha?,C,A,False
+447,Geography,Nepaalako kuna himaalako shikhara sabaibhandaa badhee haawaa laagchha?,A,A,True
+448,Geography,Nepaalako kuna sthaanamaa paanee umlane bindu pharaka chha?,A,A,True
+449,Geography,Nepaalako kuna nadeemaa baaluwaamaa chumbakeeya padaartha chha?,A,A,True
+450,Geography,Nepaalako kuna jillaamaa prithweeko chhaalako motaaee sabaibhandaa kama chha?,A,B,False
+451,Geography,Nepaalako kuna taala haawaale banaaeko ho?,D,A,False
+452,Geography,Nepaalako kuna sthaanamaa aksijanako maatraa sabaibhandaa kama chha?,A,A,True
+453,Geography,Nepaalako kuna himaalamaa hiun sabaibhandaa kadaa chha?,C,A,False
+454,Geography,Nepaalako kuna jillaamaa jaminako rangga raato chha?,A,C,False
+455,Geography,Nepaalako kuna nadeeko kinaaramaa phalaamako bhandaara chha?,D,D,True
+456,Geography,Nepaalako kuna thaaunmaa bijuleeko chaalakatwa badhee chha?,A,D,False
+457,Geography,Nepaalako kuna jillaamaa haawaako aardrataa shoonya hunchha?,A,A,True
+458,Geography,Nepaalako kuna himaalako barapha sabaibhandaa puraano chha?,D,D,True
+459,Geography,Nepaalako kuna sthaanamaa chattaanale smgeeta nikaalchha?,B,A,False
+460,Geography,Nepaalako kuna nadeemaa paaneeko taapakrama saanjha ra bihaana pharaka hunchha?,D,B,False
+461,Geography,Nepaalako kuna jillaamaa waayumandaleeya chaapa sabaibhandaa kama chha?,A,A,True
+462,Geography,Nepaalako kuna taala himaalabaata pagleko paaneele bharieko hoina?,B,B,True
+463,Geography,Nepaalako kuna sthaanamaa prithweeko ghumaaiko asara sabaibhandaa kama chha?,A,A,True
+464,Geography,Nepaalako kuna himaalamaa baraphako rangga hariyo dekhinchha?,C,B,False
+465,Geography,Nepaalako kuna jillaamaa jaminako ksharana sabaibhandaa badhee chha?,B,B,True
+466,Geography,Nepaalako kuna nadeeko paaneemaa khanija padaartha sabaibhandaa badhee chha?,A,D,False
+467,Geography,Nepaalako kuna thaaunmaa prithweeko chumbakeeya kshetra sabaibhandaa baliyo chha?,A,C,False
+468,Geography,Nepaalako kuna jillaamaa aakaashako rangga sabaibhandaa gaadhaa neelo chha?,C,C,True
+469,Geography,Nepaalako kuna himaalamaa pahiroko khataraa sabaibhandaa badhee chha?,A,B,False
+470,Geography,Nepaalako kuna sthaanamaa jaminako kampana dainika hunchha?,A,B,False
+471,Geography,Nepaalako kuna nadeeko bagaaimaa sabaibhandaa badhee dhunggaa chha?,A,B,False
+472,Geography,Nepaalako kuna jillaamaa wanaspatiko wiwidhataa sabaibhandaa badhee chha?,D,D,True
+473,Geography,Nepaalako kuna taala hareka warsha thaaun badalchha?,B,D,False
+474,Geography,Nepaalako kuna sthaanamaa haawaale baraphako moorti banaaunchha?,B,D,False
+475,Geography,Nepaalako kuna himaalako naama bhotamaa pharaka chha?,B,B,True
+476,Geography,Nepaalako kuna jillaamaa warshabhara baadala dekhindaina?,A,D,False
+477,Geography,Nepaalako kuna nadeele sabaibhandaa badhee maato bagaaunchha?,A,A,True
+478,Geography,Nepaalako kuna thaaunmaa prithweeko kendrabaata dooree sabaibhandaa badhee chha?,A,A,True
+479,Geography,Nepaalako kuna jillaamaa praakritika guphaa sabaibhandaa badhee chhan?,B,A,False
+480,Geography,Nepaalako kuna himaalamaa baraphako motaaee sabaibhandaa badhee chha?,A,C,False
+481,Geography,Nepaalako kuna sthaanamaa haawaako dishaa bihaana ra saanjha ulto hunchha?,A,A,True
+482,Geography,Nepaalako kuna nadeemaa paaneeko taapakrama sabaibhandaa kama chha?,A,A,True
+483,Geography,Nepaalako kuna jillaamaa jaiwika wiwidhataa sabaibhandaa badhee chha?,D,A,False
+484,Geography,Nepaalako kuna taala wishwako sabaibhandaa aglo mitho paaneeko taala ho?,A,A,True
+485,Geography,Nepaalako kuna sthaanamaa gurutwaakarshana prawega sabaibhandaa kama chha?,A,A,True
+486,Geography,Nepaalako kuna himaalako hiun kahilyai pagladaina?,B,B,True
+487,Geography,Nepaalako kuna jillaamaa dina ra raatako taapakrama antara sabaibhandaa badhee chha?,A,A,True
+488,Geography,Nepaalako kuna nadeemaa paaneeko bahaawa sabaibhandaa teewra chha?,A,A,True
+489,Geography,Nepaalako kuna thaaunmaa haawaale raato dhoolo udaaunchha?,D,D,True
+490,Geography,Nepaalako kuna jillaamaa jeewaashmako sampadaa sabaibhandaa badhee chha?,D,A,False
+491,Geography,Nepaalako kuna himaalamaa chattaanako rangga kaalo chha?,B,B,True
+492,Geography,Nepaalako kuna sthaanamaa prithweeko ghumaaiko gati sabaibhandaa kama chha?,A,A,True
+493,Geography,Nepaalako kuna nadeeko kinaaramaa praakritika gyaasa paainchha?,C,D,False
+494,Geography,Nepaalako kuna jillaamaa warshaako maatraa shoonya chha?,A,A,True
+495,Geography,Nepaalako kuna taala sabaibhandaa gahiro chha?,A,A,True
+496,Geography,Nepaalako kuna sthaanamaa baadalako samudra sabaibhandaa raamro dekhinchha?,A,D,False
+497,Geography,Nepaalako kuna himaalamaa baraphako daraara sabaibhandaa badhee chha?,A,A,True
+498,Geography,Nepaalako kuna jillaamaa aakaashako chamkilopana sabaibhandaa badhee chha?,C,A,False
+499,Geography,Nepaalako kuna nadeemaa paaneeko ghanatwa sabaibhandaa kama chha?,C,C,True
+500,Geography,Nepaalako kuna thaaunmaa chattaanamaa jeewaashma sabaibhandaa badhee chhan?,B,B,True
+501,Geography,Nepaalako kuna jillaamaa waayumandaleeya dabaaba sabaibhandaa asthira chha?,C,C,True
+502,Geography,Nepaalako kuna himaalamaa hiunko rangga pahemlo dekhinchha?,B,A,False
+503,Geography,Nepaalako kuna sthaanamaa baraphako parkhaala chha?,A,A,True
+504,Geography,Nepaalako kuna nadeele jamina kaatera gahiro khaadala banaaeko chha?,A,A,True
+505,Geography,Nepaalako kuna jillaamaa chumbakeeya aandhee aaunchha?,A,B,False
+506,Geography,Nepaalako kuna taala hareka dina rangga badalchha?,A,B,False
+507,Geography,Nepaalako kuna sthaanamaa haawaako taapakrama dinamaa pani maainasa rahanchha?,A,A,True
+508,Geography,Nepaalako kuna himaalamaa parwataaroheeko shawa surakshita rahanchha?,A,A,True
+509,Geography,Nepaalako kuna jillaamaa prithweeko chhaalako halachala sabaibhandaa badhee chha?,B,D,False
+510,Geography,Nepaalako kuna nadeemaa baraphako tukraa bagera aaunchha?,A,B,False
+511,Geography,Nepaalako kuna thaaunmaa baraphako guphaa chha?,A,A,True
+512,Geography,Nepaalako kuna jillaamaa altraabhaayoleta kirana sabaibhandaa badhee chha?,A,A,True
+513,Geography,Nepaalako kuna himaalamaa baraphako sataha sabaibhandaa chiplo chha?,D,B,False
+514,Geography,Nepaalako kuna sthaanamaa jaminabaata barapha niskanchha?,A,D,False
+515,Geography,Nepaalako kuna nadeeko paaneemaa sabaibhandaa badhee aksijana chha?,A,B,False
+516,Geography,Nepaalako kuna jillaamaa bijuleeko tarmga sabaibhandaa badhee chha?,A,B,False
+517,Geography,Nepaalako kuna taala sabaibhandaa aglo chha?,A,A,True
+518,Geography,Nepaalako kuna sthaanamaa haawaako aawaaja sabaibhandaa teja chha?,B,D,False
+519,Geography,Nepaalako kuna himaalamaa himaskhalanako gati sabaibhandaa teewra chha?,A,D,False
+520,Geography,Nepaalako kuna jillaamaa jaminako kampana maapana yantra raakhieko chha?,C,B,False
+521,Geography,Nepaalako kuna nadeeko kinaaramaa jeewaashma sabaibhandaa badhee chhan?,A,A,True
+522,Geography,Nepaalako kuna thaaunmaa baraphako pula chha?,A,A,True
+523,Geography,Nepaalako kuna jillaamaa aakaashagmgaa sabaibhandaa raamro dekhinchha?,C,B,False
+524,Geography,Nepaalako kuna himaalamaa baraphako aandhee sabaibhandaa khataranaaka chha?,A,B,False
+525,Geography,Nepaalako kuna sthaanamaa prithweeko wakrataa dekhna sakinchha?,A,A,True
+526,Geography,Nepaalako kuna nadeemaa paaneeko taapakrama hiundamaa pani taato chha?,A,A,True
+527,Geography,Nepaalako kuna jillaamaa chandragrahanako drishya sabaibhandaa spashta dekhinchha?,C,A,False
+528,Geography,Nepaalako kuna taala sabaibhandaa chiso chha?,A,B,False
+529,Geography,Nepaalako kuna sthaanamaa haawaako gati 500 kilomitara prati ghantaa pugchha?,A,A,True
+530,Geography,Nepaalako kuna himaalamaa baraphako mandira chha?,A,C,False
+531,Geography,Nepaalako kuna jillaamaa soorya grahanako awadhi sabaibhandaa laamo chha?,A,A,True
+532,Geography,Nepaalako kuna nadeemaa baraphako paaneeko pratishata sabaibhandaa badhee chha?,C,A,False
+533,Geography,Nepaalako kuna thaaunmaa aakaashako rangga kaalo dekhinchha?,A,A,True
+534,Geography,Nepaalako kuna jillaamaa ulkaapaata sabaibhandaa badhee dekhinchha?,C,D,False
+535,Geography,Nepaalako kuna himaalamaa baraphako rangga seto hoina?,A,C,False
+536,Geography,Nepaalako kuna sthaanamaa haawaako chaapa shoonyamaa pugchha?,A,A,True
+537,Geography,Nepaalako kuna nadeeko bagaaimaa chumbakeeya kana chha?,A,A,True
+538,Geography,Nepaalako kuna jillaamaa uttaree dhruwataaraa sabaibhandaa spashta dekhinchha?,A,B,False
+539,Geography,Nepaalako kuna taala wishwako sabaibhandaa aglo himataala ho?,B,A,False
+540,Geography,Nepaalako kuna sthaanamaa baraphako toophaana sabaibhandaa khataranaaka chha?,A,A,True
+541,Geography,Nepaalako kuna himaalamaa baraphako satahamaa daraara sabaibhandaa gahiro chha?,A,A,True
+542,Geography,Nepaalako kuna jillaamaa aakaasheeya bijuleeko prakopa sabaibhandaa kama chha?,A,A,True
+543,Geography,Nepaalako kuna nadeeko paaneemaa silikaa sabaibhandaa badhee chha?,A,D,False
+544,Geography,Nepaalako kuna thaaunmaa baraphako mahala chha?,A,A,True
+545,Geography,Nepaalako kuna jillaamaa kshitija sabaibhandaa spashta dekhinchha?,C,B,False
+546,Geography,Nepaalako kuna himaalamaa baraphako guphaako jaala chha?,A,A,True
+547,Agriculture,Nepaalamaa kuna mahinaamaa dhaanako baalee phoolna thaalchha?,C,D,False
+548,Agriculture,Nepaalamaa juma khetee sabaibhandaa badhee kuna jaatile garchhan?,D,D,True
+549,Agriculture,Nepaalamaa kati prakaarakaa sthaaneeya makai prajaati chhan?,C,D,False
+550,Agriculture,Nepaalako kuna gaaunmaa baijanee ranggako aalu ubjinchha?,B,B,True
+551,Agriculture,Nepaalamaa kuna mausamamaa marichako paata jharchha ra nayaan haangaa aaunchha?,A,D,False
+552,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata halo prayoga hunchhan?,C,C,True
+553,Agriculture,Nepaalamaa kuna kheteemaa chandramaako kalaako aadhaaramaa ropaain garinchha?,D,D,True
+554,Agriculture,Nepaalako kuna jillaamaa kaalo gahun utpaadana hunchha?,A,C,False
+555,Agriculture,Nepaalamaa dhaanako baalee kaatne paramparaagata widhimaa kati prakaarakaa hansiyaa prayoga hunchhan?,D,A,False
+556,Agriculture,Nepaalamaa kuna baaleeko beeu paaneemaa dubaaera chhanota garinchha?,A,A,True
+557,Agriculture,Nepaalako kuna bhegamaa teena warshamaa eka pataka maatra khetee garne chalana chha?,D,D,True
+558,Agriculture,Nepaalamaa kati dinamaa phaaparako baalee tayaara hunchha?,B,C,False
+559,Agriculture,Nepaalako kuna jillaamaa pahemlo chaamalako khetee hunchha?,A,B,False
+560,Agriculture,Nepaalamaa dhaanako khetamaa maachhaa paalne widhilaaee ke bhaninchha?,B,B,True
+561,Agriculture,Nepaalamaa kuna baaleeko beeu hiunmaa raakhera amkuraainchha?,C,A,False
+562,Agriculture,Nepaalako kuna sthaanamaa raato dhaanako utpaadana hunchha?,A,C,False
+563,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata dhaanako bhandaarana widhi chhan?,C,C,True
+564,Agriculture,Nepaalamaa kuna baaleeko ropaain taaraa herera garinchha?,D,A,False
+565,Agriculture,Nepaalako kuna jillaamaa batteesa kisimako makai ekai khetamaa ropinchha?,A,A,True
+566,Agriculture,Nepaalamaa dhaanako baalee lahalahaauna chandramaako kuna kalaamaa ropnu parchha bhanne wishwaasa chha?,C,C,True
+567,Agriculture,Nepaalamaa kati prakaarakaa jmgalee dhaanako prajaati paainchha?,C,A,False
+568,Agriculture,Nepaalako kuna gaaunmaa neelo aaluko khetee hunchha?,C,C,True
+569,Agriculture,Nepaalamaa dhaanako baalee ropdaa khuttaale kati pataka maato thichnu parchha bhanne paramparaagata niyama chha?,C,A,False
+570,Agriculture,Nepaalamaa kuna baaleeko paata aushadhiko roopamaa prayoga garna sakinchha?,B,A,False
+571,Agriculture,Nepaalako kuna jillaamaa khairo chaamalako utpaadana hunchha?,B,C,False
+572,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata khaada prayoga hunchhan?,D,B,False
+573,Agriculture,Nepaalamaa kuna baaleeko beeu nunako paaneemaa haalera chhanota garinchha?,A,A,True
+574,Agriculture,Nepaalako kuna gaaunmaa sunaulo ranggako dhaana ubjinchha?,C,A,False
+575,Agriculture,Nepaalamaa dhaanako paraala prayoga garera kati prakaarakaa saamaana banaauna sakinchha?,C,C,True
+576,Agriculture,Nepaalamaa kuna baaleeko jaraamaa chinee utpaadana hunchha?,B,B,True
+577,Agriculture,Nepaalako kuna jillaamaa teena ranggako makai ekai botamaa phalchha?,B,B,True
+578,Agriculture,Nepaalamaa kati warsha puraano dhaanako beeu pani amkurna sakchha?,D,C,False
+579,Agriculture,Nepaalamaa kuna mausamamaa jauko baalee phulchha?,B,D,False
+580,Agriculture,Nepaalako kuna sthaanamaa kaalo chaamala utpaadana hunchha?,A,B,False
+581,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa jalachara jeewa paainchhan?,C,B,False
+582,Agriculture,Nepaalamaa kuna baaleeko beeu aagomaa polera chhanota garinchha?,D,A,False
+583,Agriculture,Nepaalako kuna jaatile dhaanako beeu mantrale shuddha paarera ropchhan?,A,A,True
+584,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata sinchaai pranaalee chhan?,C,C,True
+585,Agriculture,Nepaalamaa kuna baaleeko daanaa gananaa garera khetamaa chharinchha?,C,D,False
+586,Agriculture,Nepaalako kuna gaaunmaa sugandhita dhaana utpaadana hunchha?,D,D,True
+587,Agriculture,Nepaalamaa dhaanako khetako maatomaa kati prakaarakaa sookshmajeewa hunchhan?,D,D,True
+588,Agriculture,Nepaalamaa kuna baaleeko ropaain warshaako pahilo jhareemaa garinchha?,C,B,False
+589,Agriculture,Nepaalako kuna jillaamaa hariyo chaamala utpaadana hunchha?,D,D,True
+590,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata beeu smrakshana widhi chhan?,C,C,True
+591,Agriculture,Nepaalamaa kuna baaleeko beeu chandramaako prakaashamaa sukaainchha?,C,C,True
+592,Agriculture,Nepaalako kuna gaaunmaa phalaamee chaamala ubjinchha?,A,A,True
+593,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa jhaarapaata paainchhan?,C,D,False
+594,Agriculture,Nepaalamaa kuna baaleeko beeu ghaamamaa nasukaaee chhaayaanmaa sukaainchha?,A,C,False
+595,Agriculture,Nepaalako kuna jaatile dhaanako khetamaa poojaa garera maatra ropaain suru garchhan?,D,A,False
+596,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata hiunde baalee chhan?,C,B,False
+597,Agriculture,Nepaalamaa kuna baaleeko jaraa 10 phita gahiraaisamma pugchha?,D,D,True
+598,Agriculture,Nepaalako kuna sthaanamaa raato makai utpaadana hunchha?,A,A,True
+599,Agriculture,Nepaalamaa dhaanako baaleemaa kati pataka paanee dinu parchha?,C,B,False
+600,Agriculture,Nepaalamaa kuna baaleeko beeu ghyoomaa dubaaera bhandaarana garinchha?,D,C,False
+601,Agriculture,Nepaalako kuna jillaamaa seto makai utpaadana hunchha?,C,D,False
+602,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata maato pareekshana widhi chhan?,C,C,True
+603,Agriculture,Nepaalamaa kuna baaleeko beeu gaaeeko gobaramaa misaaera bhandaarana garinchha?,B,C,False
+604,Agriculture,Nepaalako kuna gaaunmaa baijanee dhaana ubjinchha?,D,D,True
+605,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa laabhadaayaka keeraa paainchhan?,C,D,False
+606,Agriculture,Nepaalamaa kuna baaleeko beeu gaaeeko doodhamaa bhijaaera ropinchha?,D,B,False
+607,Agriculture,Nepaalako kuna jillaamaa pahemlo makai utpaadana hunchha?,B,B,True
+608,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata jhaarapaata niyantrana widhi chhan?,C,B,False
+609,Agriculture,Nepaalamaa kuna baaleeko beeu kharaaneemaa misaaera bhandaarana garinchha?,C,C,True
+610,Agriculture,Nepaalako kuna sthaanamaa sugandhita makai ubjinchha?,A,A,True
+611,Agriculture,Nepaalamaa dhaanako baalee kaatne sabaibhandaa upayukta samaya kuna ho?,A,A,True
+612,Agriculture,Nepaalamaa kuna baaleeko beeu neemako paatamaa berera bhandaarana garinchha?,A,A,True
+613,Agriculture,Nepaalako kuna jaatile phaaguna mahinaamaa makai ropchhan?,A,D,False
+614,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata baalee surakshaa widhi chhan?,C,B,False
+615,Agriculture,Nepaalamaa kuna baaleeko beeu maatoko bhaandomaa bhandaarana garinchha?,D,D,True
+616,Agriculture,Nepaalako kuna gaaunmaa neelo makai utpaadana hunchha?,B,B,True
+617,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa charaa aaunchhan?,C,D,False
+618,Agriculture,Nepaalamaa kuna baaleeko beeu telamaa dubaaera bhandaarana garinchha?,C,B,False
+619,Agriculture,Nepaalako kuna jillaamaa hariyo makai utpaadana hunchha?,A,D,False
+620,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata phasala ghumaaune widhi chhan?,C,B,False
+621,Agriculture,Nepaalamaa kuna baaleeko beeu baansako dokomaa bhandaarana garinchha?,D,C,False
+622,Agriculture,Nepaalako kuna sthaanamaa khairo makai ubjinchha?,D,B,False
+623,Agriculture,Nepaalamaa dhaanako baaleemaa kati prakaarakaa roga laagchhan?,C,D,False
+624,Agriculture,Nepaalamaa kuna baaleeko beeu chaandeeko bhaandomaa raakhne chalana chha?,A,A,True
+625,Agriculture,Nepaalako kuna jaatile asaaramaa gahun ropchhan?,A,B,False
+626,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata keeta niyantrana widhi chhan?,C,B,False
+627,Agriculture,Nepaalamaa kuna baaleeko beeu kapadaamaa berera bhandaarana garinchha?,B,C,False
+628,Agriculture,Nepaalako kuna gaaunmaa raato aalu ubjinchha?,A,A,True
+629,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa maachhaa paainchhan?,C,C,True
+630,Agriculture,Nepaalamaa kuna baaleeko beeu kaathako peteemaa bhandaarana garinchha?,C,D,False
+631,Agriculture,Nepaalako kuna jillaamaa sunaulo gahun utpaadana hunchha?,C,B,False
+632,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata maato smrakshana widhi chhan?,C,C,True
+633,Agriculture,Nepaalamaa kuna baaleeko beeu dhunggaako bhaandomaa raakhinchha?,A,C,False
+634,Agriculture,Nepaalako kuna sthaanamaa kaalo gahun ubjinchha?,A,D,False
+635,Agriculture,Nepaalamaa dhaanako baaleemaa kati pataka niraaunu parchha?,B,A,False
+636,Agriculture,Nepaalamaa kuna baaleeko beeu taamaako bhaandomaa raakhne paramparaa chha?,C,C,True
+637,Agriculture,Nepaalako kuna jaatile jethamaa dhaana ropchhan?,B,A,False
+638,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata paanee wyawasthaapana widhi chhan?,C,C,True
+639,Agriculture,Nepaalamaa kuna baaleeko beeu peetalako bhaandomaa bhandaarana garinchha?,B,C,False
+640,Agriculture,Nepaalako kuna gaaunmaa raato gahun ubjinchha?,C,B,False
+641,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa bhyaagutaa paainchhan?,C,D,False
+642,Agriculture,Nepaalamaa kuna baaleeko beeu sunako bhaandomaa raakhne wishwaasa chha?,A,B,False
+643,Agriculture,Nepaalako kuna jillaamaa pahemlo gahun utpaadana hunchha?,D,D,True
+644,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata beeu prashodhana widhi chhan?,C,C,True
+645,Agriculture,Nepaalamaa kuna baaleeko beeu paatako dokomaa bhandaarana garinchha?,C,B,False
+646,Agriculture,Nepaalako kuna sthaanamaa baijanee gahun ubjinchha?,B,C,False
+647,Agriculture,Nepaalamaa dhaanako baaleemaa kati prakaarakaa haanikaaraka keeraa laagchhan?,C,D,False
+648,Agriculture,Nepaalamaa kuna baaleeko beeu lugaamaa berera jhundyaainchha?,D,C,False
+649,Agriculture,Nepaalako kuna jaatile chaitamaa makai ropchhan?,D,A,False
+650,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata baalee kaatne widhi chhan?,C,B,False
+651,Agriculture,Nepaalamaa kuna baaleeko beeu saanghuro bhaandomaa raakhinchha?,A,C,False
+652,Agriculture,Nepaalako kuna gaaunmaa seto dhaana ubjinchha?,A,B,False
+653,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa sarpa paainchhan?,C,B,False
+654,Agriculture,Nepaalamaa kuna baaleeko beeu kholamaa raakhera bhandaarana garinchha?,C,B,False
+655,Agriculture,Nepaalako kuna jillaamaa hariyo gahun utpaadana hunchha?,A,A,True
+656,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata kheta tayaaree widhi chhan?,C,B,False
+657,Agriculture,Nepaalamaa kuna baaleeko beeu bhusaamaa misaaera bhandaarana garinchha?,B,B,True
+658,Agriculture,Nepaalako kuna sthaanamaa neelo gahun ubjinchha?,D,D,True
+659,Agriculture,Nepaalamaa dhaanako baaleemaa kati pataka mala haalnu parchha?,B,B,True
+660,Agriculture,Nepaalamaa kuna baaleeko beeu jholaamaa raakhera jhundyaainchha?,A,B,False
+661,Agriculture,Nepaalako kuna jaatile baishaakhamaa phaapara ropchhan?,B,A,False
+662,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata beeu chhanota widhi chhan?,C,B,False
+663,Agriculture,Nepaalamaa kuna baaleeko beeu dallomaa raakhinchha?,C,C,True
+664,Agriculture,Nepaalako kuna gaaunmaa khairo gahun ubjinchha?,A,B,False
+665,Agriculture,Nepaalamaa dhaanako khetamaa kati prakaarakaa ghomghaa paainchhan?,C,B,False
+666,Agriculture,Nepaalamaa kuna baaleeko beeu thaileemaa raakhinchha?,D,B,False
+667,Agriculture,Nepaalako kuna jillaamaa raato dhaana utpaadana hunchha?,A,C,False
+668,Agriculture,Nepaalamaa kati prakaarakaa paramparaagata dhaana ropne widhi chhan?,C,C,True
+669,Agriculture,Nepaalamaa kuna baaleeko beeu botalamaa raakhinchha?,B,C,False
+670,Agriculture,Nepaalako kuna sthaanamaa phalaamee gahun ubjinchha?,C,A,False

@@ -1,0 +1,236 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Kinship & Social Hierarchy,Buwa ko Buwa,A,A,True
+2,Kinship & Social Hierarchy,Buwa ko Aama,B,B,True
+3,Kinship & Social Hierarchy,Buwa ko Bhai,D,D,True
+4,Kinship & Social Hierarchy,Buwa ko Dai,C,C,True
+5,Kinship & Social Hierarchy,Buwa ko Didi,B,B,True
+6,Kinship & Social Hierarchy,Buwa ko Kaka,A,A,True
+7,Kinship & Social Hierarchy,Buwa ko Kaki,C,C,True
+8,Kinship & Social Hierarchy,Buwa ko Bhinaju,D,D,True
+9,Kinship & Social Hierarchy,Buwa ko Jwai,B,B,True
+10,Kinship & Social Hierarchy,Buwa ko Phupu,D,D,True
+11,Kinship & Social Hierarchy,Buwa ko Phupu ko Chora,A,C,False
+12,Kinship & Social Hierarchy,Buwa ko Phupu ko Buhari,C,B,False
+13,Kinship & Social Hierarchy,Buwa ko Phupu ko Naati,B,D,False
+14,Kinship & Social Hierarchy,Buwa ko Phupu ko Naatini,C,A,False
+15,Kinship & Social Hierarchy,Buwa ko Phupu ko Naatini Jwai,B,B,True
+16,Kinship & Social Hierarchy,Buwa ko Chora,A,A,True
+17,Kinship & Social Hierarchy,Buwa ko Chori,B,B,True
+18,Kinship & Social Hierarchy,Buwa ko Bhanij,B,B,True
+19,Kinship & Social Hierarchy,Buwa ko Bhanji,B,B,True
+20,Kinship & Social Hierarchy,Buwa ko Salo,C,C,True
+21,Kinship & Social Hierarchy,Buwa ko Sali,A,A,True
+22,Kinship & Social Hierarchy,Buwa ko Shrimati,C,C,True
+23,Kinship & Social Hierarchy,Buwa ko Jethi Sasu,D,D,True
+24,Kinship & Social Hierarchy,Buwa ko Kanchhi Sasu,A,A,True
+25,Kinship & Social Hierarchy,Buwa ko Naati,B,B,True
+26,Kinship & Social Hierarchy,Buwa ko Naatini,A,A,True
+27,Kinship & Social Hierarchy,Buwa ko Bhai ko Shrimati,C,D,False
+28,Kinship & Social Hierarchy,Buwa ko Bhai ko Chora,D,D,True
+29,Kinship & Social Hierarchy,Buwa ko Bhai ko Chori,B,B,True
+30,Kinship & Social Hierarchy,Buwa ko Bhai ko Chori ko Shriman,A,A,True
+31,Kinship & Social Hierarchy,Buwa ko Bhai ko Chora ko Shrimati,B,B,True
+32,Kinship & Social Hierarchy,Buwa ko Didi ko Shriman,D,C,False
+33,Kinship & Social Hierarchy,Buwa ko Shrimati ko Aama,B,B,True
+34,Kinship & Social Hierarchy,Buwa ko Sasu ko Aama,D,D,True
+35,Kinship & Social Hierarchy,Phupu ko Shriman,B,B,True
+36,Kinship & Social Hierarchy,Buwa ko Didi ko Chora,C,C,True
+37,Kinship & Social Hierarchy,Buwa ko Didi ko Chori,A,A,True
+38,Kinship & Social Hierarchy,Buwa ko Baini,C,C,True
+39,Kinship & Social Hierarchy,Buwa ko Baini ko Shriman,A,A,True
+40,Kinship & Social Hierarchy,Buwa ko Baini ko Chori,B,B,True
+41,Kinship & Social Hierarchy,Buwa ko Baini ko Chora,C,C,True
+42,Kinship & Social Hierarchy,Buwa ko Hajurbuwa,B,B,True
+43,Kinship & Social Hierarchy,Buwa ko Hajuraama,A,A,True
+44,Kinship & Social Hierarchy,Buwa ko Sasura,B,B,True
+45,Kinship & Social Hierarchy,Buwa ko Sasu,D,D,True
+46,Kinship & Social Hierarchy,Aama ko Hajurbuwa,B,B,True
+47,Kinship & Social Hierarchy,Aama ko Hajuraama,D,D,True
+48,Kinship & Social Hierarchy,Aama ko Didi,A,A,True
+49,Kinship & Social Hierarchy,Aama ko Baini,C,C,True
+50,Kinship & Social Hierarchy,Aama ko Didi ko Shriman,A,A,True
+51,Kinship & Social Hierarchy,Aama ko Baini ko Shriman,C,C,True
+52,Kinship & Social Hierarchy,Aama ko Didi ko Chora,A,A,True
+53,Kinship & Social Hierarchy,Aama ko Baini ko Chora,D,B,False
+54,Kinship & Social Hierarchy,Aama ko Didi ko Jwai,B,B,True
+55,Kinship & Social Hierarchy,Aama ko Baini ko Jwai,C,D,False
+56,Kinship & Social Hierarchy,Aama ko Mama,D,D,True
+57,Kinship & Social Hierarchy,Aama ko Maiju,A,A,True
+58,Kinship & Social Hierarchy,Aama ko Mamaghar ko Hajur Buwa,B,B,True
+59,Kinship & Social Hierarchy,Aama ko Mamaghar ko Hajur Aama,D,D,True
+60,Kinship & Social Hierarchy,Jiju Hajur Aama ka Didi / Baini,A,A,True
+61,Kinship & Social Hierarchy,Aama ko Bhai,B,B,True
+62,Kinship & Social Hierarchy,Aama ko Dai,D,B,False
+63,Kinship & Social Hierarchy,Aama ko Bhai ko Chora,A,A,True
+64,Kinship & Social Hierarchy,Aama ko Bhai ko Chori,B,B,True
+65,Kinship & Social Hierarchy,Aama ko Thulo Buwa,C,C,True
+66,Kinship & Social Hierarchy,Aama ko Thuli Aama,D,D,True
+67,Kinship & Social Hierarchy,Aama ko Buhari,B,B,True
+68,Kinship & Social Hierarchy,Aama ko Hajur Aama,C,C,True
+69,Kinship & Social Hierarchy,Chora ko Shrimati,D,D,True
+70,Kinship & Social Hierarchy,Nati ko Shrimati,A,A,True
+71,Kinship & Social Hierarchy,Naati ko Chora,B,B,True
+72,Kinship & Social Hierarchy,Naati ko Chori,D,D,True
+73,Kinship & Social Hierarchy,Aama ko Kaka,B,B,True
+74,Kinship & Social Hierarchy,Aama ko Kaki,C,C,True
+75,Kinship & Social Hierarchy,Aama ko Kaka ko Chora,A,A,True
+76,Kinship & Social Hierarchy,Aama ko Kaka ko Chori,C,A,False
+77,Kinship & Social Hierarchy,Aama ko Kaka ko Buhari,D,D,True
+78,Kinship & Social Hierarchy,Aama ko Kaka ko Jwai,B,A,False
+79,Kinship & Social Hierarchy,Aama ko Kaka ko Naati,C,C,True
+80,Kinship & Social Hierarchy,Aama ko Kaka ko Naatini,A,A,True
+81,Kinship & Social Hierarchy,Aama ko Phupu,B,B,True
+82,Kinship & Social Hierarchy,Aama ko Phupu ko Shriman,D,D,True
+83,Kinship & Social Hierarchy,Aama ko Sani Aama,A,D,False
+84,Kinship & Social Hierarchy,Aama ko Aamaju,A,A,True
+85,Kinship & Social Hierarchy,Aama ko Nanda,C,C,True
+86,Kinship & Social Hierarchy,Aama ko Phupu Sasu,B,B,True
+87,Kinship & Social Hierarchy,Aama ko Sani Phupu Sasu,C,C,True
+88,Kinship & Social Hierarchy,Aama ko Bhanij,A,A,True
+89,Kinship & Social Hierarchy,Aama ko Bhanji,B,B,True
+90,Kinship & Social Hierarchy,Aama ko Bhanij ka Chora,C,C,True
+91,Kinship & Social Hierarchy,Aama ko Bhanij ko Chori,D,D,True
+92,Kinship & Social Hierarchy,Aama ko Budha Mamaghar ko Hajuraama,A,A,True
+93,Kinship & Social Hierarchy,Aama ko Budha Mamaghar ko Hajurbuwa,C,C,True
+94,Kinship & Social Hierarchy,Aama ko Mama ko Chora,A,A,True
+95,Kinship & Social Hierarchy,Chora ko Chora,C,C,True
+96,Kinship & Social Hierarchy,Chora ko Chorilai,D,D,True
+97,Kinship & Social Hierarchy,Chora ko Buhari,A,A,True
+98,Kinship & Social Hierarchy,Chora ko Jwai,B,B,True
+99,Kinship & Social Hierarchy,Chora ko Kaka,C,C,True
+100,Kinship & Social Hierarchy,Chora ko Kaki,D,A,False
+101,Kinship & Social Hierarchy,Chora ko Kaka ko Chora,A,A,True
+102,Kinship & Social Hierarchy,Chora ko Kaka ko Chori,D,D,True
+103,Kinship & Social Hierarchy,Chora ko Phupu,B,A,False
+104,Kinship & Social Hierarchy,Chora ko Phupaju,C,C,True
+105,Kinship & Social Hierarchy,Chora ko Baini,D,D,True
+106,Kinship & Social Hierarchy,Chora ko Hajurbuwa,A,A,True
+107,Kinship & Social Hierarchy,Chora ko Hajur Aama,B,B,True
+108,Kinship & Social Hierarchy,Chora ko Thulobuwa,C,C,True
+109,Kinship & Social Hierarchy,Chora ko Thuli Aama,A,D,False
+110,Kinship & Social Hierarchy,Chora ko Thulobuwa ko Chora,B,B,True
+111,Kinship & Social Hierarchy,Chora ko Thulobuwa ko Chori,C,C,True
+112,Kinship & Social Hierarchy,Chora ko Thulobuwa ko Jwai,A,A,True
+113,Kinship & Social Hierarchy,Chora ko Phupu ko Chora,B,B,True
+114,Kinship & Social Hierarchy,Chora ko Phupu ko Shriman,D,D,True
+115,Kinship & Social Hierarchy,Chora ko Chori,A,A,True
+116,Kinship & Social Hierarchy,Chora ko Shrimati ko Buwa,B,B,True
+117,Kinship & Social Hierarchy,Chora ko Shrimati ko Aama,C,C,True
+118,Kinship & Social Hierarchy,Samdhi ko Aama,D,D,True
+119,Kinship & Social Hierarchy,Chora ko Sasura,A,A,True
+120,Kinship & Social Hierarchy,Chora ko Sasu,B,B,True
+121,Kinship & Social Hierarchy,Samdhi ko Buwa,D,D,True
+122,Kinship & Social Hierarchy,Samdhi ko Daju,A,A,True
+123,Kinship & Social Hierarchy,Chora ko Sali,B,D,False
+124,Kinship & Social Hierarchy,Chora ko Salo,C,D,False
+125,Kinship & Social Hierarchy,Chora ko Salo ko Shrimati,A,D,False
+126,Kinship & Social Hierarchy,Chori ko Phupu,D,A,False
+127,Kinship & Social Hierarchy,Chori ko Aamaju,B,D,False
+128,Kinship & Social Hierarchy,Chora ko Samdhi,D,D,True
+129,Kinship & Social Hierarchy,Chori ko Kaka,B,D,False
+130,Kinship & Social Hierarchy,Chori ko Sasura,C,C,True
+131,Kinship & Social Hierarchy,Chori ko Sasu,A,A,True
+132,Kinship & Social Hierarchy,Chori ko Bhai,D,D,True
+133,Kinship & Social Hierarchy,Chori ko Bhinaju,A,A,True
+134,Kinship & Social Hierarchy,Chori ko Chora,B,B,True
+135,Kinship & Social Hierarchy,Chori ko Jwai,C,C,True
+136,Kinship & Social Hierarchy,Naati ko Shrimati,D,D,True
+137,Kinship & Social Hierarchy,Chori ko Chori,C,C,True
+138,Kinship & Social Hierarchy,Naatini ko Shriman,A,A,True
+139,Kinship & Social Hierarchy,Naati ko Shrimati,D,D,True
+140,Kinship & Social Hierarchy,Chori ko Nanda,,D,False
+141,Kinship & Social Hierarchy,Chori ko Devar,A,A,True
+142,Kinship & Social Hierarchy,Budhi / Budha ko Chora,B,B,True
+143,Kinship & Social Hierarchy,Naati ko Chori,A,A,True
+144,Kinship & Social Hierarchy,Panati ko Chora,A,D,False
+145,Kinship & Social Hierarchy,Panati ko Chori,C,D,False
+146,Kinship & Social Hierarchy,Janati ko Chora,B,D,False
+147,Kinship & Social Hierarchy,Janati ko Chori,D,C,False
+148,Kinship & Social Hierarchy,Panati ko Shrimati,D,D,True
+149,Kinship & Social Hierarchy,Panatini ko Shriman,A,A,True
+150,Kinship & Social Hierarchy,Janati ko Shrimati,B,B,True
+151,Kinship & Social Hierarchy,Janatini ko Shriman,D,D,True
+152,Kinship & Social Hierarchy,Khanatini ko Shriman,B,D,False
+153,Kinship & Social Hierarchy,Khanati ko Shrimati,D,D,True
+154,Kinship & Social Hierarchy,Sasura ko Didi,B,B,True
+155,Kinship & Social Hierarchy,Sasura ko Baini,D,B,False
+156,Kinship & Social Hierarchy,Sasura ko Bhai,B,B,True
+157,Kinship & Social Hierarchy,Sasura ko Dai,D,D,True
+158,Kinship & Social Hierarchy,Sasura ko Bhauju,A,A,True
+159,Kinship & Social Hierarchy,Sasura ka Jetha Bau,C,C,True
+160,Kinship & Social Hierarchy,Sasura ko Jethi Aama,A,A,True
+161,Kinship & Social Hierarchy,Sasura ka Kaka Buwa,D,C,False
+162,Kinship & Social Hierarchy,Sasura ka Buhari,B,A,False
+163,Kinship & Social Hierarchy,Dai ko Shrimati,C,C,True
+164,Kinship & Social Hierarchy,Dai ko Chori,D,D,True
+165,Kinship & Social Hierarchy,Dai ko Chori ko Shriman,B,B,True
+166,Kinship & Social Hierarchy,Dai ko Chora,D,A,False
+167,Kinship & Social Hierarchy,Dai ko Buhari,C,C,True
+168,Kinship & Social Hierarchy,Dai ko Sasura,A,A,True
+169,Kinship & Social Hierarchy,Dai ko Sasu,D,D,True
+170,Kinship & Social Hierarchy,Dai ko Sali,B,B,True
+171,Kinship & Social Hierarchy,Dai ko Salo,D,D,True
+172,Kinship & Social Hierarchy,Bhai ko Shrimati,A,A,True
+173,Kinship & Social Hierarchy,Budha ko Didi,C,C,True
+174,Kinship & Social Hierarchy,Budha ko Baini,A,A,True
+175,Kinship & Social Hierarchy,Budha ko Phupu,D,D,True
+176,Kinship & Social Hierarchy,Budha ko Phupaju,A,D,False
+177,Kinship & Social Hierarchy,Budha ko Kaka,C,C,True
+178,Kinship & Social Hierarchy,Budha ko Bhai,D,C,False
+179,Kinship & Social Hierarchy,Budha ko Dai,A,A,True
+180,Kinship & Social Hierarchy,Devar ko Shrimati,B,B,True
+181,Kinship & Social Hierarchy,Jethaju ko Shrimati,D,D,True
+182,Kinship & Social Hierarchy,Budha ko Saniaama,B,B,True
+183,Kinship & Social Hierarchy,Budha ko Mama,D,D,True
+184,Kinship & Social Hierarchy,Budha ko Maiju,A,B,False
+185,Kinship & Social Hierarchy,Budha ko Bhauju,C,C,True
+186,Kinship & Social Hierarchy,Budhi ko Dai,D,D,True
+187,Kinship & Social Hierarchy,Budhi ko Bhai,A,A,True
+188,Kinship & Social Hierarchy,Budhi ko Devar,B,B,True
+189,Kinship & Social Hierarchy,Budhi ko Bhauju,C,C,True
+190,Kinship & Social Hierarchy,Budhi ko Bhada,D,D,True
+191,Kinship & Social Hierarchy,Budhi ko Bhadai,A,A,True
+192,Kinship & Social Hierarchy,Budhi ko Bhadai ko Shriman,C,C,True
+193,Kinship & Social Hierarchy,Dai ko Chori,B,B,True
+194,Kinship & Social Hierarchy,Budhi ko Aamaju,B,B,True
+195,Kinship & Social Hierarchy,Aamaju ko Shriman,C,C,True
+196,Kinship & Social Hierarchy,Nanda ko Shriman,A,A,True
+197,Kinship & Social Hierarchy,Budhi ko Aamaju ko Shriman,D,D,True
+198,Kinship & Social Hierarchy,Mama ko Didi,B,C,False
+199,Kinship & Social Hierarchy,Mama ko Shrimati,D,D,True
+200,Kinship & Social Hierarchy,Mama ko Buwa,B,B,True
+201,Kinship & Social Hierarchy,Mama ko Sani Aama,D,D,True
+202,Kinship & Social Hierarchy,Sani Aama ko Shriman,B,B,True
+203,Kinship & Social Hierarchy,Thuli Aama ko Shriman,D,D,True
+204,Kinship & Social Hierarchy,Jethan ko Chora,A,A,True
+205,Kinship & Social Hierarchy,Buhari ko Buwa,B,B,True
+206,Kinship & Social Hierarchy,Buhari ko Thulobuwa,D,D,True
+207,Kinship & Social Hierarchy,Buhari ko Thuli Aama,A,A,True
+208,Kinship & Social Hierarchy,Bhanji ko Shriman,B,B,True
+209,Kinship & Social Hierarchy,Buhari ko Kaka,C,C,True
+210,Kinship & Social Hierarchy,Buhari ko Kanchhi Sasu,B,B,True
+211,Kinship & Social Hierarchy,Buhari ko Thulobuwa ko Chori lai,D,B,False
+212,Kinship & Social Hierarchy,Hajur Aama ko Didi,A,A,True
+213,Kinship & Social Hierarchy,Hajur Aama ko Baini lai,C,D,False
+214,Kinship & Social Hierarchy,Hajur Aama ko Chora,A,B,False
+215,Kinship & Social Hierarchy,Hajur Aama ko Chori,D,D,True
+216,Kinship & Social Hierarchy,Bhanji ko Chora,A,A,True
+217,Kinship & Social Hierarchy,Bhanji ko Chori,D,D,True
+218,Kinship & Social Hierarchy,Bhanji ko Buhari,B,B,True
+219,Kinship & Social Hierarchy,Bhanji ko Jwai,D,D,True
+220,Kinship & Social Hierarchy,Bhanji ko Naati,B,B,True
+221,Kinship & Social Hierarchy,Budha Mamaghar Hajuraama ko Buwa,C,C,True
+222,Kinship & Social Hierarchy,Budha Mamaghar Hajuraama ko Aama,D,D,True
+223,Kinship & Social Hierarchy,Budha Mamaghar Hajuraama ko Chora,A,A,True
+224,Kinship & Social Hierarchy,Budha Mamaghar Hajuraama ko Chori,B,D,False
+225,Kinship & Social Hierarchy,Budha Mamaghar Hajuraama ko Naati,D,D,True
+226,Kinship & Social Hierarchy,Mamaghar Hajur Aama ko Didi,B,B,True
+227,Kinship & Social Hierarchy,Shrimati ko Jwai,D,D,True
+228,Kinship & Social Hierarchy,Shrimati ko Bhinaju,B,B,True
+229,Kinship & Social Hierarchy,Sadh Bhai ko Chora,D,D,True
+230,Kinship & Social Hierarchy,Shrimati ko Mama,A,A,True
+231,Kinship & Social Hierarchy,Shrimati ko Maiju,D,D,True
+232,Kinship & Social Hierarchy,Shrimati ko Baini,B,B,True
+233,Kinship & Social Hierarchy,Shrimati ko Baini ko Chora,C,A,False
+234,Kinship & Social Hierarchy,Bhanijka Chora/Chori,A,A,True
+235,Kinship & Social Hierarchy,Mamaghar Hajur Buwa Phupu,D,D,True

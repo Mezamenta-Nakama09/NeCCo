@@ -1,0 +1,19 @@
+Metrics for Result_Romanized-Cultural-Etiqu.csv
+==============================
+Accuracy:  0.7186
+Precision: 0.8729
+Recall:    0.7186
+F1 Score:  0.7692
+==============================
+Total Samples: 199
+Valid Samples: 199
+
+Category-wise Breakdown:
+------------------------------
+Category: Cultural Etiquette
+  Samples:   199
+  Accuracy:  0.7186
+  Precision: 0.8729
+  Recall:    0.7186
+  F1 Score:  0.7692
+

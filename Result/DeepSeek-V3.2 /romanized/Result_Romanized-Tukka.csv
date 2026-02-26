@@ -1,0 +1,191 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Ukhan/Tukka,nachna na janne agan tedo ,C,C,True
+2,Ukhan/Tukka,hatko mahila,C,B,False
+3,Ukhan/Tukka,aago bina dhuwa hudaina,B,A,False
+4,Ukhan/Tukka,kaan bharnu ,C,C,True
+5,Ukhan/Tukka,yek haath le tali bajdaina,A,B,False
+6,Ukhan/Tukka,tauko khanu,B,A,False
+7,Ukhan/Tukka,utt ko mukh ma jeera,B,C,False
+8,Ukhan/Tukka,aakha chimlinu,B,A,False
+9,Ukhan/Tukka,naam thulo darshan sano,A,A,True
+10,Ukhan/Tukka,satto janu,B,C,False
+11,Ukhan/Tukka,loot ko dhan fupuko sradha ,B,C,False
+12,Ukhan/Tukka,mukh fernu ,A,D,False
+13,Ukhan/Tukka,jata hawa uta paat,C,B,False
+14,Ukhan/Tukka,naak khumchyaunu ,B,B,True
+15,Ukhan/Tukka,dudh ko jaleko chaaacha pani fukdai khancha,B,B,True
+16,Ukhan/Tukka,khutta tannu,B,C,False
+17,Ukhan/Tukka,"kaag laai bel pakyo, harsha na bismat",B,C,False
+18,Ukhan/Tukka,aakha lagaunu ,B,C,False
+19,Ukhan/Tukka,ek magh le jado jadaina ,A,B,False
+20,Ukhan/Tukka,haath uthaunu ,A,C,False
+21,Ukhan/Tukka,khane mukh lai junga le chekdaina ,B,B,True
+22,Ukhan/Tukka,dimag khapaunu ,B,B,True
+23,Ukhan/Tukka,paralko aago ,B,B,True
+24,Ukhan/Tukka,bhau khanu ,B,D,False
+25,Ukhan/Tukka,man changa toh kathaitima ganga,A,A,True
+26,Ukhan/Tukka,haath halnu ,B,B,True
+27,Ukhan/Tukka,aakash ko fal aakha tari mar,A,B,False
+28,Ukhan/Tukka,kaan thado hunu ,B,B,True
+29,Ukhan/Tukka,bhaisi aagadi bin bajaunu ,B,B,True
+30,Ukhan/Tukka,ranga badalnu ,B,B,True
+31,Ukhan/Tukka,dhilo bhaye pani ramro ,B,B,True
+32,Ukhan/Tukka,jaal ma parnu ,C,C,True
+33,Ukhan/Tukka,aafno agadi aang ko bhaisi nadekhne ,B,B,True
+34,Ukhan/Tukka,pakha lagnu ,B,B,True
+35,Ukhan/Tukka,naulo kura ma nau din ramailo ,A,A,True
+36,Ukhan/Tukka,aakha khulnu ,C,B,False
+37,Ukhan/Tukka,kalo ashyar bhaisi barabar,B,A,False
+38,Ukhan/Tukka,haath dhoyera khanu ,B,B,True
+39,Ukhan/Tukka,syal le napayeko angur amilo ,B,B,True
+40,Ukhan/Tukka,goru becheko saino,A,C,False
+41,Ukhan/Tukka,ragat pasina bagaunu ,B,B,True
+42,Ukhan/Tukka,kaan ma tel halera basnu ,B,B,True
+43,Ukhan/Tukka,othe jawaf ,A,D,False
+44,Ukhan/Tukka,haath mukh jodnu ,B,C,False
+45,Ukhan/Tukka,paani mathi ko obhano ,B,C,False
+46,Ukhan/Tukka,man marnu ,A,D,False
+47,Ukhan/Tukka,aakash patal garnu ,B,A,False
+48,Ukhan/Tukka,daat dekhaunu ,B,D,False
+49,Ukhan/Tukka,bakhro choreko khutta kapnu ,C,B,False
+50,Ukhan/Tukka,pet palnu ,B,B,True
+51,Ukhan/Tukka,ghar ko na ghat ko ,A,D,False
+52,Ukhan/Tukka,aakha tarnu ,B,A,False
+53,Ukhan/Tukka,haath badhnu ,C,A,False
+54,Ukhan/Tukka,isara ma nachnu ,B,C,False
+55,Ukhan/Tukka,thorei ko lobh ma dherai gumaunu ,C,A,False
+56,Ukhan/Tukka,ghati samaunu ,C,A,False
+57,Ukhan/Tukka,aafno dhol aafai pitnu ,A,A,True
+58,Ukhan/Tukka,nunchuk hunu ,C,C,True
+59,Ukhan/Tukka,patto napaunu ,B,A,False
+60,Ukhan/Tukka,haath khali hunu ,C,C,True
+61,Ukhan/Tukka,gidhhe akha lagaunu ,B,B,True
+62,Ukhan/Tukka,chokho man ,A,A,True
+63,Ukhan/Tukka,bauko bihe hernu ,A,C,False
+64,Ukhan/Tukka,kaan thunnu ,A,C,False
+65,Ukhan/Tukka,gheu chatnu ,B,B,True
+66,Ukhan/Tukka,paakhuri surkinu ,A,C,False
+67,Ukhan/Tukka,haath bata niskanu ,B,A,False
+68,Ukhan/Tukka,aakha ugharnu ,B,A,False
+69,Ukhan/Tukka,baagh ko mukh ma haath halnu ,B,B,True
+70,Ukhan/Tukka,naadi samaunu ,B,C,False
+71,Ukhan/Tukka,mukh mitho garnu ,A,A,True
+72,Ukhan/Tukka,bhitra ghau hunu ,B,B,True
+73,Ukhan/Tukka,khutta uchalnu ,B,B,True
+74,Ukhan/Tukka,man fukaunu ,A,A,True
+75,Ukhan/Tukka,aago ma gheu halnu ,B,D,False
+76,Ukhan/Tukka,haath chatnu ,A,B,False
+77,Ukhan/Tukka,darha dekhaunu ,B,B,True
+78,Ukhan/Tukka,aakha fuknu ,C,A,False
+79,Ukhan/Tukka,paani piunu ,B,B,True
+80,Ukhan/Tukka,khutta ropnu ,A,A,True
+81,Ukhan/Tukka,haath pasarnu ,A,A,True
+82,Ukhan/Tukka,tauko thoknu ,A,A,True
+83,Ukhan/Tukka,ritto hunu ,A,A,True
+84,Ukhan/Tukka,man dukhaunu ,B,B,True
+85,Ukhan/Tukka,aakha tannu ,A,B,False
+86,Ukhan/Tukka,dailo dhakdhakyaunu ,B,B,True
+87,Ukhan/Tukka,mukh chornu ,A,A,True
+88,Ukhan/Tukka,ghata khanu ,B,B,True
+89,Ukhan/Tukka,kaan samaunu ,A,B,False
+90,Ukhan/Tukka,tauko gannu ,A,B,False
+91,Ukhan/Tukka,man jitnu ,A,B,False
+92,Ukhan/Tukka,bhau badnu ,A,A,True
+93,Ukhan/Tukka,pitta khalbalinu ,B,B,True
+94,Ukhan/Tukka,haath jhiknu ,A,C,False
+95,Ukhan/Tukka,aakha jhimkinu ,A,B,False
+96,Ukhan/Tukka,khutta kamaunu ,A,B,False
+97,Ukhan/Tukka,दाँत काट्नु,A,A,True
+98,Ukhan/Tukka,kaag ko chal haas ko chal ,A,A,True
+99,Ukhan/Tukka,haath kasera basnu ,A,B,False
+100,Ukhan/Tukka,ninko ghau charkinu ,A,B,False
+101,Ukhan/Tukka,mukh ma kaalo dalnu ,A,A,True
+102,Ukhan/Tukka,aaganmai chiplinu ,A,D,False
+103,Ukhan/Tukka,ghoda bechera sutnu ,A,A,True
+104,Ukhan/Tukka,naak rakhnu ,A,B,False
+105,Ukhan/Tukka,haath safa hunu ,A,D,False
+106,Ukhan/Tukka,bhui na bhado hunu ,B,B,True
+107,Ukhan/Tukka,papad belnu ,A,B,False
+108,Ukhan/Tukka,chaati fulnu ,A,B,False
+109,Ukhan/Tukka,haath khumchyaunu ,A,A,True
+110,Ukhan/Tukka,naak katnu ,A,A,True
+111,Ukhan/Tukka,khutta adkinu ,A,B,False
+112,Ukhan/Tukka,mukh chalaunu ,A,B,False
+113,Ukhan/Tukka,haath lagaunu ,A,A,True
+114,Ukhan/Tukka,pithyuu farkaunu ,A,A,True
+115,Ukhan/Tukka,aakha taraunu ,A,D,False
+116,Ukhan/Tukka,man badhnu ,A,B,False
+117,Ukhan/Tukka,saat samudra paari ,A,A,True
+118,Ukhan/Tukka,mukh chilaunu ,A,B,False
+119,Ukhan/Tukka,dhad baliyo hunu ,A,B,False
+120,Ukhan/Tukka,haath lambinu ,A,C,False
+121,Ukhan/Tukka,naak mathi chadnu ,A,A,True
+122,Ukhan/Tukka,kaan paknu ,A,C,False
+123,Ukhan/Tukka,ghuda teknu ,A,A,True
+124,Ukhan/Tukka,paani nachalnu ,A,C,False
+125,Ukhan/Tukka,tauko bhari hunu ,A,B,False
+126,Ukhan/Tukka,man polnu ,A,B,False
+127,Ukhan/Tukka,dekhaunu ,A,C,False
+128,Ukhan/Tukka,jibro chiplinu ,A,A,True
+129,Ukhan/Tukka,aakha dhamilo hunu ,A,B,False
+130,Ukhan/Tukka,pet kataunu ,A,A,True
+131,Ukhan/Tukka,दाँत किट्नु,A,C,False
+132,Ukhan/Tukka,haath kitnu ,A,C,False
+133,Ukhan/Tukka,man fatnu ,A,C,False
+134,Ukhan/Tukka,naadi chalnu ,A,A,True
+135,Ukhan/Tukka,tauko uchalnu ,A,A,True
+136,Ukhan/Tukka,aakha singarnu ,B,D,False
+137,Ukhan/Tukka,haath jamnu ,A,A,True
+138,Ukhan/Tukka,mukh banda garnu ,A,A,True
+139,Ukhan/Tukka,kaan thappa hunu ,B,C,False
+140,Ukhan/Tukka,khutta ukhelnu ,A,B,False
+141,Ukhan/Tukka,dimag chalnu ,A,C,False
+142,Ukhan/Tukka,naak bhachinu ,A,B,False
+143,Ukhan/Tukka,chati pitnu ,A,A,True
+144,Ukhan/Tukka,haath kapnu ,A,C,False
+145,Ukhan/Tukka,aakha rasaunu ,A,D,False
+146,Ukhan/Tukka,pakha farkinu ,A,A,True
+147,Ukhan/Tukka,man addinu ,A,B,False
+148,Ukhan/Tukka,tauko ghumnu ,A,A,True
+149,Ukhan/Tukka,haath pasina aaunu ,A,A,True
+150,Ukhan/Tukka,kaan khada hunu ,A,B,False
+151,Ukhan/Tukka,mukh mitho parnu ,A,A,True
+152,Ukhan/Tukka,khutta tana tan ,A,D,False
+153,Ukhan/Tukka, aakha ropnu ,A,C,False
+154,Ukhan/Tukka,dailo banda hunu ,A,B,False
+155,Ukhan/Tukka,naak siurinu ,A,B,False
+156,Ukhan/Tukka,haath baliyo hunu ,A,B,False
+157,Ukhan/Tukka,man haraunu ,A,B,False
+158,Ukhan/Tukka,tauko khaptinu ,A,B,False
+159,Ukhan/Tukka,aakha bijhyaunu ,A,B,False
+160,Ukhan/Tukka,khutta rakhnu ,A,B,False
+161,Ukhan/Tukka,haath suknu ,A,D,False
+162,Ukhan/Tukka,kaan dukhnu ,A,C,False
+163,Ukhan/Tukka,mukh ujyalo hunu ,A,A,True
+164,Ukhan/Tukka,pithyu thapthapaunu ,A,D,False
+165,Ukhan/Tukka,aakha dulaunu ,A,B,False
+166,Ukhan/Tukka,man chornu ,A,B,False
+167,Ukhan/Tukka,khutta baliyo hunu ,A,B,False
+168,Ukhan/Tukka,haath bata futkinu ,A,C,False
+169,Ukhan/Tukka,naak uchalnu ,A,C,False
+170,Ukhan/Tukka,kaan samatnu ,A,B,False
+171,Ukhan/Tukka,mukh lukaunu ,A,A,True
+172,Ukhan/Tukka,dimag nachalnu ,A,C,False
+173,Ukhan/Tukka,aakha bhirnu ,A,D,False
+174,Ukhan/Tukka,haath tatnu ,A,B,False
+175,Ukhan/Tukka,khutta thaminu ,A,D,False
+176,Ukhan/Tukka,man galnu ,A,D,False
+177,Ukhan/Tukka,tauko jhuknu ,A,B,False
+178,Ukhan/Tukka,aakha udaunu ,A,C,False
+179,Ukhan/Tukka,haath chiplinu ,A,D,False
+180,Ukhan/Tukka,naak khasnu ,A,C,False
+181,Ukhan/Tukka,kaan banda garnu ,A,A,True
+182,Ukhan/Tukka,mukh thunnu ,A,B,False
+183,Ukhan/Tukka,dahine baya hunu ,A,D,False
+184,Ukhan/Tukka,aakha tarsanu ,A,D,False
+185,Ukhan/Tukka,haath jodnu ,A,B,False
+186,Ukhan/Tukka,khutta umarnu,A,C,False
+187,Ukhan/Tukka,man dagmgaunu ,A,B,False
+188,Ukhan/Tukka,tauko tannu ,A,A,True
+189,Ukhan/Tukka,aakha napugnu ,A,D,False
+190,Ukhan/Tukka,haath parnu ,A,A,True

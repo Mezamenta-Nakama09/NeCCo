@@ -1,0 +1,19 @@
+Metrics for Result_English-Cultural-Etiqu.csv
+==============================
+Accuracy:  0.8187
+Precision: 0.8363
+Recall:    0.8187
+F1 Score:  0.8164
+==============================
+Total Samples: 199
+Valid Samples: 193
+
+Category-wise Breakdown:
+------------------------------
+Category: Cultural Etiquette
+  Samples:   193
+  Accuracy:  0.8187
+  Precision: 0.8363
+  Recall:    0.8187
+  F1 Score:  0.8164
+

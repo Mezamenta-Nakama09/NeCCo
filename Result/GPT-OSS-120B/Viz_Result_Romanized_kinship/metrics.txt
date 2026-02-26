@@ -1,0 +1,19 @@
+Metrics for Result_Romanized_kinship.csv
+==============================
+Accuracy:  0.5129
+Precision: 0.5161
+Recall:    0.5129
+F1 Score:  0.5129
+==============================
+Total Samples: 235
+Valid Samples: 232
+
+Category-wise Breakdown:
+------------------------------
+Category: Kinship & Social Hierarchy
+  Samples:   232
+  Accuracy:  0.5129
+  Precision: 0.5161
+  Recall:    0.5129
+  F1 Score:  0.5129
+

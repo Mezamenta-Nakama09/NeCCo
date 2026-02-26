@@ -1,0 +1,19 @@
+Metrics for Result_Romanized-Tukka.csv
+==============================
+Accuracy:  0.4709
+Precision: 0.6561
+Recall:    0.4709
+F1 Score:  0.5171
+==============================
+Total Samples: 190
+Valid Samples: 189
+
+Category-wise Breakdown:
+------------------------------
+Category: Ukhan/Tukka
+  Samples:   189
+  Accuracy:  0.4709
+  Precision: 0.6561
+  Recall:    0.4709
+  F1 Score:  0.5171
+

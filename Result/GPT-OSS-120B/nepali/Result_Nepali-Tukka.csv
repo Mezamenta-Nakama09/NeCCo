@@ -1,0 +1,191 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Ukhan/Tukka,नाच्न नजान्ने आँगन टेढो,C,C,True
+2,Ukhan/Tukka,हातको मैला,C,D,False
+3,Ukhan/Tukka,आगो बिना धुवाँ हुँदैन,B,B,True
+4,Ukhan/Tukka,कान भर्नु,C,A,False
+5,Ukhan/Tukka,एक हातले ताली बज्दैन,A,A,True
+6,Ukhan/Tukka,टाउको खानु,B,A,False
+7,Ukhan/Tukka,ऊँटको मुखमा जीरा,B,B,True
+8,Ukhan/Tukka,आँखा चिम्लनु,B,B,True
+9,Ukhan/Tukka,नाम ठूलो दर्शन सानो,A,A,True
+10,Ukhan/Tukka,सातो जानु,B,A,False
+11,Ukhan/Tukka,लुटको धन फुपुको श्राद्ध,B,B,True
+12,Ukhan/Tukka,मुख फेर्नु,A,D,False
+13,Ukhan/Tukka,जता हावा उता पात,C,C,True
+14,Ukhan/Tukka,नाक खुम्च्याउनु,B,B,True
+15,Ukhan/Tukka,दूधको जलेको छाछ पनि फुक्दै खान्छ,B,A,False
+16,Ukhan/Tukka,खुट्टा तान्नु,B,D,False
+17,Ukhan/Tukka,कागलाई बेल पाक्यो हर्ष न विस्मात,B,B,True
+18,Ukhan/Tukka,आँखा लगाउनु,B,B,True
+19,Ukhan/Tukka,एक माघले जाडो जाँदैन,A,A,True
+20,Ukhan/Tukka,हात उठाउनु,A,A,True
+21,Ukhan/Tukka,खाने मुखलाई जुँगाले छेक्दैन,B,B,True
+22,Ukhan/Tukka,दिमाग खपाउनु,B,B,True
+23,Ukhan/Tukka,परालको आगो,B,B,True
+24,Ukhan/Tukka,भाउ खानु,B,B,True
+25,Ukhan/Tukka,मन चंगा तो कठौतीमा गंगा,A,A,True
+26,Ukhan/Tukka,हात हाल्नु,B,B,True
+27,Ukhan/Tukka,आकाशको फल आँखा तरी मर,A,A,True
+28,Ukhan/Tukka,कान ठाडो हुनु,B,B,True
+29,Ukhan/Tukka,भैँसी अगाडि बीन बजाउनु,B,B,True
+30,Ukhan/Tukka,रंग बदल्नु,B,B,True
+31,Ukhan/Tukka,ढिलो भए पनि राम्रो,B,B,True
+32,Ukhan/Tukka,जालमा पार्नु,C,C,True
+33,Ukhan/Tukka,आफ्नो आङको भैँसी नदेख्ने,B,B,True
+34,Ukhan/Tukka,पाखा लाग्नु,B,D,False
+35,Ukhan/Tukka,नौलो कुरामा नौ दिन रमाइलो,A,A,True
+36,Ukhan/Tukka,आँखा खुल्नु,C,C,True
+37,Ukhan/Tukka,कालो अक्षर भैँसी बराबर,B,B,True
+38,Ukhan/Tukka,हात धोएर लाग्नु,B,A,False
+39,Ukhan/Tukka,स्यालले नपाएको अंगुर अमिलो,B,A,False
+40,Ukhan/Tukka,गोरु बेचेको साइनो,A,C,False
+41,Ukhan/Tukka,रगत पसिना बगाउनु,B,C,False
+42,Ukhan/Tukka,कानमा तेल हालेर बस्नु,B,B,True
+43,Ukhan/Tukka,ओठे जवाफ,A,A,True
+44,Ukhan/Tukka,हात मुख जोड्नु,B,A,False
+45,Ukhan/Tukka,पानी माथिको ओभानो,B,C,False
+46,Ukhan/Tukka,मन मार्नु,A,A,True
+47,Ukhan/Tukka,आकाश पाताल गर्नु,B,B,True
+48,Ukhan/Tukka,दाँत देखाउनु,B,B,True
+49,Ukhan/Tukka,बाख्रो चोरेको खुट्टा काँप्नु,C,C,True
+50,Ukhan/Tukka,पेट पाल्नु,B,A,False
+51,Ukhan/Tukka,घरको न घाटको,A,A,True
+52,Ukhan/Tukka,आँखा तर्नु,B,A,False
+53,Ukhan/Tukka,हात बाँध्नु,C,C,True
+54,Ukhan/Tukka,इसारामा नाच्नु,B,B,True
+55,Ukhan/Tukka,थोरैको लोभमा धेरै गुमाउनु,C,C,True
+56,Ukhan/Tukka,घाँटी समाउनु,C,A,False
+57,Ukhan/Tukka,आफ्नो ढोल आफैं पिट्नु,A,A,True
+58,Ukhan/Tukka,नुनचुक हुनु,C,D,False
+59,Ukhan/Tukka,पत्तो नपाउनु,B,B,True
+60,Ukhan/Tukka,हात खाली हुनु,C,B,False
+61,Ukhan/Tukka,गिद्धे आँखा लगाउनु,B,B,True
+62,Ukhan/Tukka,चोखो मन,A,A,True
+63,Ukhan/Tukka,बाउको बिहे हेर्नु,A,A,True
+64,Ukhan/Tukka,कान थुन्नु,A,A,True
+65,Ukhan/Tukka,घिउ चाट्नु,B,B,True
+66,Ukhan/Tukka,पाखुरी सुर्किनु,A,B,False
+67,Ukhan/Tukka,हातबाट निस्कनु,B,B,True
+68,Ukhan/Tukka,आँखा उघार्नु,B,B,True
+69,Ukhan/Tukka,बाघको मुखमा हात हाल्नु,B,B,True
+70,Ukhan/Tukka,नाडी समाउनु,B,A,False
+71,Ukhan/Tukka,मुख मिठो गर्नु,A,A,True
+72,Ukhan/Tukka,भित्र घाउ हुनु,B,A,False
+73,Ukhan/Tukka,खुट्टा उचाल्नु,B,A,False
+74,Ukhan/Tukka,मन फुकाउनु,A,A,True
+75,Ukhan/Tukka,आगोमा घिउ हाल्नु,B,B,True
+76,Ukhan/Tukka,हात चाट्नु,A,B,False
+77,Ukhan/Tukka,दाह्रा देखाउनु,B,A,False
+78,Ukhan/Tukka,आँखा फुक्नु,C,B,False
+79,Ukhan/Tukka,पानी पिउनु,B,B,True
+80,Ukhan/Tukka,खुट्टा रोप्नु,A,A,True
+81,Ukhan/Tukka,हात पसार्नु,A,B,False
+82,Ukhan/Tukka,टाउको ठोक्नु,A,D,False
+83,Ukhan/Tukka,रित्तो हुनु,A,A,True
+84,Ukhan/Tukka,मन दुखाउनु,B,B,True
+85,Ukhan/Tukka,आँखा तान्नु,A,D,False
+86,Ukhan/Tukka,दैलो ढकढक्याउनु,B,B,True
+87,Ukhan/Tukka,मुख चोर्नु,A,A,True
+88,Ukhan/Tukka,घाटा खानु,B,B,True
+89,Ukhan/Tukka,कान समाउनु,A,B,False
+90,Ukhan/Tukka,टाउको गन्नु,A,C,False
+91,Ukhan/Tukka,मन जित्नु,A,A,True
+92,Ukhan/Tukka,भाउ बढ्नु,A,A,True
+93,Ukhan/Tukka,पित्त खलबलिनु,B,B,True
+94,Ukhan/Tukka,हात झिक्नु,A,A,True
+95,Ukhan/Tukka,आँखा झिम्किनु,A,A,True
+96,Ukhan/Tukka,खुट्टा कमाउनु,A,C,False
+97,Ukhan/Tukka,दाँत काट्नु,A,A,True
+98,Ukhan/Tukka,कागको चाल हाँसको चाल,A,A,True
+99,Ukhan/Tukka,हात कसेर बस्नु,A,A,True
+100,Ukhan/Tukka,नुनको घाउ छर्किनु,A,A,True
+101,Ukhan/Tukka,मुखमा कालो दल्नु,A,A,True
+102,Ukhan/Tukka,आँगनमै चिप्लिनु,A,C,False
+103,Ukhan/Tukka,घोडा बेचेर सुत्नु,A,A,True
+104,Ukhan/Tukka,नाक राख्नु,A,A,True
+105,Ukhan/Tukka,हात सफा हुनु,A,B,False
+106,Ukhan/Tukka,भुइँ न भाँडो हुनु,B,A,False
+107,Ukhan/Tukka,पापड बेल्नु,A,D,False
+108,Ukhan/Tukka,छाती फुल्नु,A,A,True
+109,Ukhan/Tukka,हात खुम्च्याउनु,A,D,False
+110,Ukhan/Tukka,नाक कट्नु,A,A,True
+111,Ukhan/Tukka,खुट्टा अड्किनु,A,A,True
+112,Ukhan/Tukka,मुख चलाउनु,A,A,True
+113,Ukhan/Tukka,हात लगाउनु,A,A,True
+114,Ukhan/Tukka,पिठ्यु फर्काउनु,A,B,False
+115,Ukhan/Tukka,आँखा तराउनु,A,C,False
+116,Ukhan/Tukka,मन बाँध्नु,A,A,True
+117,Ukhan/Tukka,सात समुद्र पारि,A,A,True
+118,Ukhan/Tukka,मुख चिलाउनु,A,C,False
+119,Ukhan/Tukka,ढाड बलियो हुनु,A,B,False
+120,Ukhan/Tukka,हात लम्बिनु,A,C,False
+121,Ukhan/Tukka,नाक माथि चढ्नु,A,A,True
+122,Ukhan/Tukka,कान पाक्नु,A,D,False
+123,Ukhan/Tukka,घुँडा टेक्नु,A,C,False
+124,Ukhan/Tukka,पानी नचल्नु,A,C,False
+125,Ukhan/Tukka,टाउको भारी हुनु,A,A,True
+126,Ukhan/Tukka,मन पोल्नु,A,C,False
+127,Ukhan/Tukka,हात जोड्नु,A,A,True
+128,Ukhan/Tukka,जिब्रो चिप्लिनु,A,A,True
+129,Ukhan/Tukka,आँखा धमिलो हुनु,A,A,True
+130,Ukhan/Tukka,पेट कटाउनु,A,B,False
+131,Ukhan/Tukka,दाँत किट्नु,A,A,True
+132,Ukhan/Tukka,हात काटिनु,A,B,False
+133,Ukhan/Tukka,मन फाट्नु,A,A,True
+134,Ukhan/Tukka,नाडी चल्नु,A,A,True
+135,Ukhan/Tukka,टाउको उचाल्नु,A,B,False
+136,Ukhan/Tukka,आँखा सिंगार्नु,B,B,True
+137,Ukhan/Tukka,हात जम्नु,A,A,True
+138,Ukhan/Tukka,मुख बन्द गर्नु,A,A,True
+139,Ukhan/Tukka,कान ठप्प हुनु,B,B,True
+140,Ukhan/Tukka,खुट्टा उखेलिनु,A,C,False
+141,Ukhan/Tukka,दिमाग चल्नु,A,C,False
+142,Ukhan/Tukka,नाक भाँचिनु,A,A,True
+143,Ukhan/Tukka,छाती पिट्नु,A,A,True
+144,Ukhan/Tukka,हात काप्नु,A,A,True
+145,Ukhan/Tukka,आँखा रसाउनु,A,A,True
+146,Ukhan/Tukka,पाखा फर्किनु,A,A,True
+147,Ukhan/Tukka,मन अडिनु,A,B,False
+148,Ukhan/Tukka,टाउको घुम्नु,A,C,False
+149,Ukhan/Tukka,हात पसिना आउनु,A,A,True
+150,Ukhan/Tukka,कान खडा हुनु,A,A,True
+151,Ukhan/Tukka,मुख मीठो पार्नु,A,A,True
+152,Ukhan/Tukka,खुट्टा तानातान,A,D,False
+153,Ukhan/Tukka,आँखा रोप्नु,A,B,False
+154,Ukhan/Tukka,दैलो बन्द हुनु,A,C,False
+155,Ukhan/Tukka,नाक सिउर्नु,A,B,False
+156,Ukhan/Tukka,हात बलियो हुनु,A,B,False
+157,Ukhan/Tukka,मन हराउनु,A,B,False
+158,Ukhan/Tukka,टाउको खप्टिनु,A,B,False
+159,Ukhan/Tukka,आँखा बिछ्याउनु,A,D,False
+160,Ukhan/Tukka,खुट्टा राख्नु,A,A,True
+161,Ukhan/Tukka,हात सुक्नु,A,B,False
+162,Ukhan/Tukka,कान दुख्नु,A,B,False
+163,Ukhan/Tukka,मुख उज्यालो हुनु,A,A,True
+164,Ukhan/Tukka,पिठ्यु थप्थपाउनु,A,A,True
+165,Ukhan/Tukka,आँखा डुलाउनु,A,B,False
+166,Ukhan/Tukka,मन चोर्नु,A,A,True
+167,Ukhan/Tukka,खुट्टा बलियो हुनु,A,B,False
+168,Ukhan/Tukka,हातबाट फुत्किनु,A,A,True
+169,Ukhan/Tukka,नाक उचाल्नु,A,A,True
+170,Ukhan/Tukka,कान समात्नु,A,B,False
+171,Ukhan/Tukka,मुख लुकाउनु,A,A,True
+172,Ukhan/Tukka,दिमाग नचल्नु,A,A,True
+173,Ukhan/Tukka,आँखा भरिनु,A,B,False
+174,Ukhan/Tukka,हात तात्नु,A,A,True
+175,Ukhan/Tukka,खुट्टा थामिनु,A,A,True
+176,Ukhan/Tukka,मन गल्नु,A,A,True
+177,Ukhan/Tukka,टाउको झुक्नु,A,B,False
+178,Ukhan/Tukka,आँखा उडाउनु,A,B,False
+179,Ukhan/Tukka,हात चिप्लिनु,A,A,True
+180,Ukhan/Tukka,नाक खस्नु,A,A,True
+181,Ukhan/Tukka,कान बन्द गर्नु,A,.,False
+182,Ukhan/Tukka,मुख थुन्नु,A,A,True
+183,Ukhan/Tukka,दाहिने बायाँ हुनु,A,B,False
+184,Ukhan/Tukka,आँखा तर्सनु,A,A,True
+185,Ukhan/Tukka,हात जोडिनु,A,B,False
+186,Ukhan/Tukka,खुट्टा उमार्नु,A,B,False
+187,Ukhan/Tukka,मन डगमगाउनु,A,A,True
+188,Ukhan/Tukka,टाउको तत्नु,A,C,False
+189,Ukhan/Tukka,आँखा नपुग्नु,A,A,True
+190,Ukhan/Tukka,हात पर्नु,A,A,True

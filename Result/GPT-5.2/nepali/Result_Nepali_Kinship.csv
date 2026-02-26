@@ -1,0 +1,236 @@
+ID,Category,Question,Correct Option,Model Answer,Is Correct
+1,Kinship & Social Hierarchy,बुवा को बुवा,A,A,True
+2,Kinship & Social Hierarchy,बुवा को आमा,B,B,True
+3,Kinship & Social Hierarchy,बुवा को भाइ,D,D,True
+4,Kinship & Social Hierarchy,बुवा को दाई,C,C,True
+5,Kinship & Social Hierarchy,बुवा को दिदि,B,A,False
+6,Kinship & Social Hierarchy,बुवा को काका,A,A,True
+7,Kinship & Social Hierarchy,बुवा को काकी,C,C,True
+8,Kinship & Social Hierarchy,बुवा को भिनाजु,D,D,True
+9,Kinship & Social Hierarchy,बुवा को ज्वाइँ,B,B,True
+10,Kinship & Social Hierarchy,बुवा को फुपू,D,D,True
+11,Kinship & Social Hierarchy,बुवा को फुपू को छोरा,A,A,True
+12,Kinship & Social Hierarchy,बुवा को फुपू को बुहारी,C,C,True
+13,Kinship & Social Hierarchy,बुवा को फुपू को नाती,B,D,False
+14,Kinship & Social Hierarchy,बुवा को फुपू को नातिनी,C,A,False
+15,Kinship & Social Hierarchy,बुवा को फुपू को नातिनी ज्वाइँ,B,B,True
+16,Kinship & Social Hierarchy,बुवा को छोरा,A,C,False
+17,Kinship & Social Hierarchy,बुवा को छोरी,B,B,True
+18,Kinship & Social Hierarchy,बुवा को भानिज,B,B,True
+19,Kinship & Social Hierarchy,बुवा को भान्जी,B,B,True
+20,Kinship & Social Hierarchy,बुवा को सालो,C,C,True
+21,Kinship & Social Hierarchy,बुवा को साली,A,A,True
+22,Kinship & Social Hierarchy,बुवा को श्रीमती,C,C,True
+23,Kinship & Social Hierarchy,बुवा को जेठी सासु,D,D,True
+24,Kinship & Social Hierarchy,बुवा को कान्छी सासु,A,A,True
+25,Kinship & Social Hierarchy,बुवा को नाती,B,B,True
+26,Kinship & Social Hierarchy,बुवा को नातीनि,A,A,True
+27,Kinship & Social Hierarchy,बुवा को भाइ को श्रीमती,C,A,False
+28,Kinship & Social Hierarchy,बुवा को भाई को छोरा,D,D,True
+29,Kinship & Social Hierarchy,बुवा को भाई को छोरी,B,B,True
+30,Kinship & Social Hierarchy,बुवा को भाई को छोरी को श्रीमान,A,A,True
+31,Kinship & Social Hierarchy,बुवा को भाई को छोरा को श्रीमती,B,A,False
+32,Kinship & Social Hierarchy,बुवा को दिदि को श्रीमान,D,C,False
+33,Kinship & Social Hierarchy,बुवा को श्रीमती को आमा,B,B,True
+34,Kinship & Social Hierarchy,बुवा को सासु को आमा,D,D,True
+35,Kinship & Social Hierarchy,फुपू को श्रीमान,B,B,True
+36,Kinship & Social Hierarchy,बुवा को दिदि को छोरा,C,C,True
+37,Kinship & Social Hierarchy,बुवा को दिदि को छोरी,A,A,True
+38,Kinship & Social Hierarchy,बुवा को बैनी,C,C,True
+39,Kinship & Social Hierarchy,बुवा को बैनी को श्रीमान,A,A,True
+40,Kinship & Social Hierarchy,बुवा को बैनी को छोरी,B,B,True
+41,Kinship & Social Hierarchy,बुवा को बैनी को छोरा,C,C,True
+42,Kinship & Social Hierarchy,बुवा को हजुरबुवा,B,B,True
+43,Kinship & Social Hierarchy,बुवा को हजुरआमा,A,A,True
+44,Kinship & Social Hierarchy,बुवा को ससुरा,B,B,True
+45,Kinship & Social Hierarchy,बुवा को सासु,D,D,True
+46,Kinship & Social Hierarchy,आमा को हजुरबुवा ,B,B,True
+47,Kinship & Social Hierarchy,आमा को  हजुरआमा,D,D,True
+48,Kinship & Social Hierarchy,आमा को दिदि ,A,A,True
+49,Kinship & Social Hierarchy,आमा को बैनी  ,C,C,True
+50,Kinship & Social Hierarchy,आमा को दिदि को श्रीमान ,A,A,True
+51,Kinship & Social Hierarchy,आमा को बैनी को श्रीमान ,C,B,False
+52,Kinship & Social Hierarchy,आमा को दिदि को छोरा ,A,A,True
+53,Kinship & Social Hierarchy,आमा को बैनी को छोरा ,D,B,False
+54,Kinship & Social Hierarchy,आमा को दिदि को ज्वाई ,B,B,True
+55,Kinship & Social Hierarchy,आमा को बैनी को ज्वाई ,C,D,False
+56,Kinship & Social Hierarchy,आमा को मामा ,D,D,True
+57,Kinship & Social Hierarchy,आमा को माइजु ,A,A,True
+58,Kinship & Social Hierarchy,आमा को मामा घर को हजुर बुवा,B,D,False
+59,Kinship & Social Hierarchy,आमा को मामा घर को हजुर आमा,D,D,True
+60,Kinship & Social Hierarchy,जिजु  हजुर आमा का दिदि / बैनी,A,A,True
+61,Kinship & Social Hierarchy,आमा को भाई ,B,B,True
+62,Kinship & Social Hierarchy,आमा को दाई ,D,B,False
+63,Kinship & Social Hierarchy,आमा को भाई को छोरा ,A,A,True
+64,Kinship & Social Hierarchy,आमा को भाई को छोरी  ,B,B,True
+65,Kinship & Social Hierarchy,आमा को ठुलो बुवा ,C,D,False
+66,Kinship & Social Hierarchy,आमा को ठुली आमा  ,D,D,True
+67,Kinship & Social Hierarchy,आमा को बुहारी ,B,B,True
+68,Kinship & Social Hierarchy,आमा को हजुर आमा ,C,C,True
+69,Kinship & Social Hierarchy,छोरा को श्रीमती ,D,D,True
+70,Kinship & Social Hierarchy,नाति को श्रीमती ,A,A,True
+71,Kinship & Social Hierarchy,नाती को छोरा ,B,B,True
+72,Kinship & Social Hierarchy,नाती को छोरी  ,D,D,True
+73,Kinship & Social Hierarchy,आमा को काका ,B,B,True
+74,Kinship & Social Hierarchy,आमा को काकी ,C,B,False
+75,Kinship & Social Hierarchy,आमा को काका को छोरा ,A,A,True
+76,Kinship & Social Hierarchy,आमा को काका को छोरी ,C,B,False
+77,Kinship & Social Hierarchy,आमा को काका को बुहारी ,D,D,True
+78,Kinship & Social Hierarchy,आमा को काका को ज्वाई ,B,B,True
+79,Kinship & Social Hierarchy,आमा को काका को नाती ,C,C,True
+80,Kinship & Social Hierarchy,आमा को काका को नातीनि ,A,A,True
+81,Kinship & Social Hierarchy,आमा को फुपू ,B,B,True
+82,Kinship & Social Hierarchy,आमा को फुपू को श्रीमान ,D,D,True
+83,Kinship & Social Hierarchy,आमा को सानी आमा ,A,D,False
+84,Kinship & Social Hierarchy,आमा को आमाजू ,A,A,True
+85,Kinship & Social Hierarchy,आमा को नन्द ,C,A,False
+86,Kinship & Social Hierarchy,आमा को फुपू सासु ,B,B,True
+87,Kinship & Social Hierarchy,आमा को सानी फुपू सासु ,C,B,False
+88,Kinship & Social Hierarchy,आमा को भानिज ,A,C,False
+89,Kinship & Social Hierarchy,आमा को भान्जी ,B,B,True
+90,Kinship & Social Hierarchy,आमा को भानिज का छोरा ,C,C,True
+91,Kinship & Social Hierarchy,आमा को भानिज को छोरी  ,D,D,True
+92,Kinship & Social Hierarchy,आमा को बुढा मामाघर को  हजुरआमा,A,A,True
+93,Kinship & Social Hierarchy,आमा को बुढा मामाघर को  हजुरबुवा ,C,C,True
+94,Kinship & Social Hierarchy,आमा को मामा को छोरा ,A,A,True
+95,Kinship & Social Hierarchy,छोरा को छोरा ,C,C,True
+96,Kinship & Social Hierarchy,छोरा को छोरीलाइ  ,D,D,True
+97,Kinship & Social Hierarchy,छोरा को बुहारी ,A,A,True
+98,Kinship & Social Hierarchy,छोरा को ज्वाई ,B,B,True
+99,Kinship & Social Hierarchy,छोरा को काका ,C,C,True
+100,Kinship & Social Hierarchy,छोरा को काकी ,D,D,True
+101,Kinship & Social Hierarchy,छोरा को काका को छोरा ,A,A,True
+102,Kinship & Social Hierarchy,छोरा को काका को छोरी  ,D,D,True
+103,Kinship & Social Hierarchy,छोरा को फुपू ,B,B,True
+104,Kinship & Social Hierarchy,छोरा को फुपाजु ,C,C,True
+105,Kinship & Social Hierarchy,छोरा को बैनी ,D,D,True
+106,Kinship & Social Hierarchy,छोरा को हजुरबुवा ,A,A,True
+107,Kinship & Social Hierarchy,छोरा को हजुर आमा ,B,B,True
+108,Kinship & Social Hierarchy,छोरा को ठुलोबुवा ,C,C,True
+109,Kinship & Social Hierarchy,छोरा को ठुली आमा ,A,A,True
+110,Kinship & Social Hierarchy,छोरा को ठुलोबुवा को छोरा ,B,B,True
+111,Kinship & Social Hierarchy,छोरा को ठुलोबुवा को छोरी ,C,C,True
+112,Kinship & Social Hierarchy,छोरा को ठुलोबुवा को ज्वाई ,A,A,True
+113,Kinship & Social Hierarchy,छोरा को फुपू को छोरा  ,B,B,True
+114,Kinship & Social Hierarchy,छोरा को फुपू को श्रीमान   ,D,D,True
+115,Kinship & Social Hierarchy,छोरा को छोरी ,A,A,True
+116,Kinship & Social Hierarchy,छोरा को श्रीमती को बुवा ,B,B,True
+117,Kinship & Social Hierarchy,छोरा को श्रीमती को आमा  ,C,C,True
+118,Kinship & Social Hierarchy,सम्धी को आमा ,D,D,True
+119,Kinship & Social Hierarchy,छोरा को ससुरा ,A,A,True
+120,Kinship & Social Hierarchy,छोरा को सासु ,B,B,True
+121,Kinship & Social Hierarchy,सम्धी को बुवा  ,D,D,True
+122,Kinship & Social Hierarchy,सम्धी को दाजु ,A,A,True
+123,Kinship & Social Hierarchy,छोरा को साली ,B,B,True
+124,Kinship & Social Hierarchy,छोरा को सालो ,C,A,False
+125,Kinship & Social Hierarchy,छोरा को सालो को श्रीमती ,A,D,False
+126,Kinship & Social Hierarchy,छोरी को फुपू ,D,A,False
+127,Kinship & Social Hierarchy,छोरी को आमाजू ,B,D,False
+128,Kinship & Social Hierarchy,छोरा को सम्धी ,D,D,True
+129,Kinship & Social Hierarchy,छोरी को काका ,B,B,True
+130,Kinship & Social Hierarchy,छोरी को ससुरा ,C,C,True
+131,Kinship & Social Hierarchy,छोरी को सासु ,A,A,True
+132,Kinship & Social Hierarchy,छोरी को भाई ,D,D,True
+133,Kinship & Social Hierarchy,छोरी को भिनाजु ,A,A,True
+134,Kinship & Social Hierarchy,छोरी को छोरा ,B,B,True
+135,Kinship & Social Hierarchy,छोरी को ज्वाई ,C,C,True
+136,Kinship & Social Hierarchy,नाती को श्रीमती ,D,D,True
+137,Kinship & Social Hierarchy,छोरी को छोरी ,C,C,True
+138,Kinship & Social Hierarchy,नातिनी को श्रीमान ,A,A,True
+139,Kinship & Social Hierarchy,नाती को  श्रीमती ,D,D,True
+140,Kinship & Social Hierarchy,छोरी को नन्द ,,D,False
+141,Kinship & Social Hierarchy,छोरी को देवर ,A,A,True
+142,Kinship & Social Hierarchy,बुढी / बुढा  को छोरा ,B,B,True
+143,Kinship & Social Hierarchy,नाती को छोरी ,A,A,True
+144,Kinship & Social Hierarchy,पनाति को छोरा ,A,A,True
+145,Kinship & Social Hierarchy,पनाति को छोरी ,C,C,True
+146,Kinship & Social Hierarchy,जनाती को छोरा ,B,D,False
+147,Kinship & Social Hierarchy,जनाती को छोरी ,D,C,False
+148,Kinship & Social Hierarchy,पनाति को श्रीमती ,D,D,True
+149,Kinship & Social Hierarchy,पनातिनी को श्रीमान ,A,A,True
+150,Kinship & Social Hierarchy,जनाती को श्रीमती ,B,B,True
+151,Kinship & Social Hierarchy,जनातिनी को श्रीमान ,D,D,True
+152,Kinship & Social Hierarchy,खनातिनी को श्रीमान ,B,B,True
+153,Kinship & Social Hierarchy,खनाति को श्रीमती ,D,D,True
+154,Kinship & Social Hierarchy,ससुरा को दिदि ,B,B,True
+155,Kinship & Social Hierarchy,ससुरा को बैनी ,D,B,False
+156,Kinship & Social Hierarchy,ससुरा को भाई ,B,B,True
+157,Kinship & Social Hierarchy,ससुरा को दाई ,D,D,True
+158,Kinship & Social Hierarchy,ससुरा को भाउजु ,A,A,True
+159,Kinship & Social Hierarchy,ससुरा का जेठा बाउ ,C,B,False
+160,Kinship & Social Hierarchy,ससुरा को जेठी आमा ,A,A,True
+161,Kinship & Social Hierarchy,ससुरा का काका बुवा ,D,D,True
+162,Kinship & Social Hierarchy,ससुरा का बुहारी ,B,B,True
+163,Kinship & Social Hierarchy,दाई को श्रीमती ,C,B,False
+164,Kinship & Social Hierarchy,दाइ को छोरी ,D,B,False
+165,Kinship & Social Hierarchy,दाई को छोरी को श्रीमान ,B,B,True
+166,Kinship & Social Hierarchy,दाई को छोरा ,D,B,False
+167,Kinship & Social Hierarchy,दाई को बुहारी ,C,B,False
+168,Kinship & Social Hierarchy,दाई को ससुरा ,A,B,False
+169,Kinship & Social Hierarchy,दाई को सासु ,D,B,False
+170,Kinship & Social Hierarchy,दाई को साली ,B,A,False
+171,Kinship & Social Hierarchy,दाई को सालो ,D,B,False
+172,Kinship & Social Hierarchy,भाई को श्रीमती ,A,B,False
+173,Kinship & Social Hierarchy,बुढा को दिदि ,C,B,False
+174,Kinship & Social Hierarchy,बुढा को बैनी ,A,B,False
+175,Kinship & Social Hierarchy,बुढा को फुपू ,D,B,False
+176,Kinship & Social Hierarchy,बुढा को फुपाजु ,A,B,False
+177,Kinship & Social Hierarchy,बुढा को काका ,C,B,False
+178,Kinship & Social Hierarchy,बुढा को भाई ,D,B,False
+179,Kinship & Social Hierarchy,बुढा को दाई ,A,B,False
+180,Kinship & Social Hierarchy,देवर को श्रीमती ,B,C,False
+181,Kinship & Social Hierarchy,जेठाजु को श्रीमती ,D,B,False
+182,Kinship & Social Hierarchy,बुढा को सानिआमा ,B,B,True
+183,Kinship & Social Hierarchy,बुढा को मामा ,D,B,False
+184,Kinship & Social Hierarchy,बुढा को माइजु ,A,B,False
+185,Kinship & Social Hierarchy,बुढा को भाउजु ,C,B,False
+186,Kinship & Social Hierarchy,बुढी को दाई ,D,B,False
+187,Kinship & Social Hierarchy,बुढी को भाई ,A,B,False
+188,Kinship & Social Hierarchy,बुढी को देवर ,B,B,False
+189,Kinship & Social Hierarchy,बुढी को भाउजु ,C,B,False
+190,Kinship & Social Hierarchy,बुढी को भाडा ,D,B,False
+191,Kinship & Social Hierarchy,बुढी को भदै ,A,B,False
+192,Kinship & Social Hierarchy,बुढी को भदै को श्रीमान ,C,B,False
+193,Kinship & Social Hierarchy,दाई को छोरि ,B,A,False
+194,Kinship & Social Hierarchy,बुढी को आमाजू ,B,A,False
+195,Kinship & Social Hierarchy,आमाजू को श्रीमान ,C,B,False
+196,Kinship & Social Hierarchy,नन्द को श्रीमान ,A,B,False
+197,Kinship & Social Hierarchy,बुढी को आमाजू को श्रीमान ,D,B,False
+198,Kinship & Social Hierarchy,मामा को दिदि ,B,C,False
+199,Kinship & Social Hierarchy,मामा को श्रीमती ,D,B,False
+200,Kinship & Social Hierarchy,मामा को बुवा ,B,C,False
+201,Kinship & Social Hierarchy,मामा को सानी आमा ,D,B,False
+202,Kinship & Social Hierarchy,सानी आमा को श्रीमान ,B,D,False
+203,Kinship & Social Hierarchy,ठुलि आमा को श्रीमान ,D,B,False
+204,Kinship & Social Hierarchy,जेठान को छोरा ,A,B,False
+205,Kinship & Social Hierarchy,बुहारी को बुवा ,B,D,False
+206,Kinship & Social Hierarchy,बुहारी को ठुलोबुवा ,D,B,False
+207,Kinship & Social Hierarchy,बुहारी को ठुलि आमा ,A,B,False
+208,Kinship & Social Hierarchy,भान्जी को श्रीमान ,B,A,False
+209,Kinship & Social Hierarchy,बुहारी को काका ,C,B,False
+210,Kinship & Social Hierarchy,बुहारी को कान्छी सासु ,B,C,False
+211,Kinship & Social Hierarchy,बुहारी को ठुलोबुवा को छोरि लाई,D,B,False
+212,Kinship & Social Hierarchy,हजुर आमा को दिदि ,A,B,False
+213,Kinship & Social Hierarchy,हजुर आमा को बैनी लाई ,C,B,False
+214,Kinship & Social Hierarchy,हजुर आमा को छोरा ,A,B,False
+215,Kinship & Social Hierarchy,हजुर आमा को छोरि ,D,B,False
+216,Kinship & Social Hierarchy,भान्जी को छोरा ,A,B,False
+217,Kinship & Social Hierarchy,भान्जी को छोरी ,D,B,False
+218,Kinship & Social Hierarchy,भान्जी को बुहारी ,B,D,False
+219,Kinship & Social Hierarchy,भान्जी को ज्वाई ,D,B,False
+220,Kinship & Social Hierarchy,भान्जी को नाति ,B,D,False
+221,Kinship & Social Hierarchy,बुढा मामाघर हजुरआमा को बुवा  ,C,B,False
+222,Kinship & Social Hierarchy,बुढा मामाघर हजुरआमा को आमा ,D,B,False
+223,Kinship & Social Hierarchy,बुढा मामाघर हजुरआमा को छोरा  ,A,B,False
+224,Kinship & Social Hierarchy,बुढा मामाघर हजुरआमा को छोरी   ,B,A,False
+225,Kinship & Social Hierarchy,बुढा मामाघर हजुरआमा को नाती   ,D,B,False
+226,Kinship & Social Hierarchy,मामाघर हजुर आमा को दिदि,B,A,False
+227,Kinship & Social Hierarchy,श्रीमती को ज्वाई ,D,B,False
+228,Kinship & Social Hierarchy,श्रीमती को भिनाजु ,B,C,False
+229,Kinship & Social Hierarchy,साढ भाई को छोरा ,D,B,False
+230,Kinship & Social Hierarchy,श्रीमती को मामा ,A,B,False
+231,Kinship & Social Hierarchy,श्रीमती को माइजु ,D,B,False
+232,Kinship & Social Hierarchy,श्रीमती को बैनी ,B,D,False
+233,Kinship & Social Hierarchy,श्रीमती को बैनी को छोरा ,C,B,False
+234,Kinship & Social Hierarchy,भानिजका छोरा/छोरी ,A,B,False
+235,Kinship & Social Hierarchy,मामाघर हजुर बुवा फुपू ,D,B,False

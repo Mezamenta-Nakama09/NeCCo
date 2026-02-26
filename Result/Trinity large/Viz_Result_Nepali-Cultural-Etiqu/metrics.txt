@@ -1,0 +1,19 @@
+Metrics for Result_Nepali-Cultural-Etiqu.csv
+==============================
+Accuracy:  0.9045
+Precision: 0.9046
+Recall:    0.9045
+F1 Score:  0.9043
+==============================
+Total Samples: 199
+Valid Samples: 199
+
+Category-wise Breakdown:
+------------------------------
+Category: Cultural Etiquette
+  Samples:   199
+  Accuracy:  0.9045
+  Precision: 0.9046
+  Recall:    0.9045
+  F1 Score:  0.9043
+

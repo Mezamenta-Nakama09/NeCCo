@@ -1,0 +1,19 @@
+Metrics for Result_Nepali_Kinship.csv
+==============================
+Accuracy:  0.5322
+Precision: 0.5421
+Recall:    0.5322
+F1 Score:  0.5345
+==============================
+Total Samples: 235
+Valid Samples: 233
+
+Category-wise Breakdown:
+------------------------------
+Category: Kinship & Social Hierarchy
+  Samples:   233
+  Accuracy:  0.5322
+  Precision: 0.5421
+  Recall:    0.5322
+  F1 Score:  0.5345
+
